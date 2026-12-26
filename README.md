@@ -80,9 +80,12 @@ Mình nhận kết nối về **tạo video, nội dung số, website và ứng 
 
 **Bạn đang ấp ủ điều gì?** Gửi mình vài dòng về mục tiêu, đối tượng sử dụng và thời gian dự kiến — mình sẽ cùng bạn bắt đầu từ bước đầu tiên.
 
-## 🚀 Dự án
+## 🚀 Dự án nổi bật
 
-Mình sẽ cập nhật mục này khi có dự án mới đủ hoàn thiện để giới thiệu. Trong lúc chờ, bạn có thể xem [các repository trên GitHub](https://github.com/duongdvh?tab=repositories).
+- **[SkillLoop](https://github.com/duongdvh/SkillLoop)** — cộng đồng học kỹ năng qua dự án thực hành, lộ trình nhỏ và AI Coach. Có chế độ xem trước; tài khoản và dữ liệu lưu lâu dài cần cấu hình Supabase.
+- **[Gọn](https://github.com/duongdvh/Gon)** — bộ tiện ích web miễn phí, ưu tiên quyền riêng tư: tạo prompt/kế hoạch từ ý tưởng, xử lý văn bản, PDF, ảnh, QR và nhiều việc thường ngày. [Mở website Gọn](https://duongdvh.github.io/Gon/).
+
+[Khám phá toàn bộ repository](https://github.com/duongdvh?tab=repositories).
 
 ## 📬 Kết nối với mình
 
