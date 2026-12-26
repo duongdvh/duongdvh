@@ -2,10 +2,10 @@
 
 # 👋 Xin chào, mình là Đào Văn Hải Dương
 
-### AI đồng hành · Phát triển sản phẩm web
+### Từ ý tưởng đến giá trị · AI đồng hành
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=21&pause=1000&color=93B8FF&center=true&vCenter=true&width=880&lines=AI+%C4%91%E1%BB%93ng+h%C3%A0nh+xuy%C3%AAn+su%E1%BB%91t;Bi%E1%BA%BFn+%C3%BD+t%C6%B0%E1%BB%9Fng+th%C3%A0nh+website;S%E1%BA%A3n+ph%E1%BA%A9m+h%E1%BB%AFu+%C3%ADch+cho+c%C3%B4ng+vi%E1%BB%87c;T%E1%BB%B1+ch%E1%BB%A7+trong+m%E1%BB%97i+d%E1%BB%B1+%C3%A1n" alt="Freelancer · AI · Web · Hợp tác" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=21&pause=1000&color=93B8FF&center=true&vCenter=true&width=880&lines=Bi%E1%BA%BFn+%C3%BD+t%C6%B0%E1%BB%9Fng+th%C3%A0nh+gi%C3%A1+tr%E1%BB%8B;T%E1%BA%A1o+video%2C+website+v%C3%A0+n%E1%BB%99i+dung+s%E1%BB%91;Gi%E1%BA%A3i+quy%E1%BA%BFt+v%E1%BA%A5n+%C4%91%E1%BB%81+c%C3%B9ng+AI;Th%E1%BB%AD+nghi%E1%BB%87m%2C+x%C3%A2y+d%E1%BB%B1ng%2C+ho%C3%A0n+thi%E1%BB%87n" alt="Freelancer · AI · Web · Hợp tác" />
 </p>
 
 <p>
@@ -13,7 +13,7 @@
 <a href="https://t.me/hackatoo"><img src="https://img.shields.io/badge/TRAO_ĐỔI_HỢP_TÁC-93B8FF?style=for-the-badge&labelColor=0b1714" alt="Trao đổi hợp tác qua Telegram" /></a>
 </p>
 
-<p><b>Mình là freelancer, dùng AI làm cộng sự xuyên suốt công việc.</b> Từ làm rõ nhu cầu và lên kế hoạch đến xây dựng website, mình kết hợp AI để đi nhanh từ ý tưởng tới sản phẩm. Mình cũng chia sẻ cách ứng dụng AI thực tế, dễ hiểu để mọi người tự tin bắt đầu. Mỗi việc đều hướng tới kết quả hữu ích, được kiểm tra và hoàn thiện cẩn thận.</p>
+<p><b>Bạn có ý tưởng? Mình cùng AI tìm cách biến nó thành giá trị thực tế.</b> Từ tạo video, website và nội dung số đến giải quyết vấn đề, AI đồng hành trong quá trình thử nghiệm và hoàn thiện. Mình định hướng, kiểm tra kết quả và chia sẻ cách ứng dụng AI dễ hiểu để bạn cũng có thể bắt đầu.</p>
 
 </div>
 
@@ -30,7 +30,7 @@
 | **Họ tên** | Đào Văn Hải Dương |
 | **Biệt danh** | **HACKATO** · `@hackato` |
 | **Hiện tại** | Freelancer · AI × Web |
-| **Lĩnh vực** | Ứng dụng AI · Phát triển website · Hướng dẫn kỹ năng AI |
+| **Lĩnh vực** | Tạo video và nội dung số · Phát triển website · Giải quyết vấn đề bằng AI · Hướng dẫn kỹ năng AI |
 
 ## 🧰 Công nghệ mình sử dụng
 
@@ -45,19 +45,19 @@
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
 </p>
 
-## 🤖 Công cụ AI đồng hành
+## 🤖 Từ ý tưởng đến giá trị cùng AI
 
-Claude và Codex hỗ trợ mình nghiên cứu, lên ý tưởng, xây dựng và rà soát sản phẩm. Mình vẫn là người xác định hướng đi, kiểm tra đầu ra và chịu trách nhiệm với kết quả cuối cùng.
+Claude và Codex là những công cụ AI đồng hành trong quy trình của mình. Chỉ cần có ý tưởng, mình cùng AI tìm cách phát triển thành video, website, nội dung số hoặc giải pháp cho một vấn đề thực tế. AI hỗ trợ thử nghiệm và hoàn thiện; mình xác định hướng đi, kiểm tra đầu ra và chịu trách nhiệm với kết quả cuối cùng.
 
 ## ✨ Câu chuyện của mình
 
-Mình là **sinh viên IT tại UTH**. Mình thích biến ý tưởng thành sản phẩm web dễ sử dụng và chia sẻ cách ứng dụng công nghệ theo hướng thực tế.
+Mình là **sinh viên IT tại UTH**. Mình quan tâm đến cách công nghệ giúp biến ý tưởng thành sản phẩm hữu ích và giúp mọi người giải quyết công việc thực tế.
 
 ## ⚡ Những điều mình tập trung
 
 | ✦ Tạo sản phẩm | ✦ Chia sẻ kỹ năng | ✦ Học và thử nghiệm |
 |---|---|---|
-| Dùng AI để biến ý tưởng thành website rõ ràng, dễ dùng. | Hướng dẫn cách đặt yêu cầu và chọn cách ứng dụng AI phù hợp. | Thực hành AI × Web, tự học và chia sẻ điều hữu ích. |
+| Tạo video, website và nội dung số từ ý tưởng. | Tìm hướng xử lý vấn đề thực tế bằng AI. | Hướng dẫn kỹ năng AI và chia sẻ cách làm dễ áp dụng. |
 
 ## 🧭 Cách mình tiếp cận
 
@@ -76,7 +76,7 @@ Mình sẽ tiếp tục bổ sung nội dung khi có sản phẩm và trải ngh
 
 ## 🤝 Hợp tác cùng mình
 
-Mình nhận kết nối và trao đổi về **website, ứng dụng AI và tự động hóa quy trình**. Nếu bạn có một vấn đề cần giải quyết, ý tưởng muốn thử nghiệm hoặc cần người đồng hành phát triển sản phẩm, mình sẵn sàng cùng bạn làm rõ mục tiêu và tìm hướng triển khai phù hợp.
+Mình nhận kết nối về **tạo video, nội dung số, website và ứng dụng AI để giải quyết vấn đề**. Nếu bạn có ý tưởng hoặc công việc muốn cải thiện, mình sẵn sàng cùng bạn làm rõ mục tiêu, thử hướng phù hợp và đưa ý tưởng tiến gần hơn đến kết quả mong muốn.
 
 **Bạn đang ấp ủ điều gì?** Gửi mình vài dòng về mục tiêu, đối tượng sử dụng và thời gian dự kiến — mình sẽ cùng bạn bắt đầu từ bước đầu tiên.
 
