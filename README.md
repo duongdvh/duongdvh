@@ -30,10 +30,7 @@
 | **Họ tên** | Đào Văn Hải Dương |
 | **Biệt danh** | **HACKATO** · `@hackato` |
 | **Hiện tại** | Freelancer · AI × Web |
-| **Lĩnh vực** | AI ứng dụng · Phát triển website · Đào tạo kỹ năng AI |
-| **Quan tâm** | AI ứng dụng · Tạo website · Đào tạo kỹ năng sử dụng AI |
-| **Trao đổi** | [Telegram · @hackatoo](https://t.me/hackatoo) · [Email](mailto:duongdvh.py@gmail.com) |
-| **Website** | [duongdvh.github.io/Profile](https://duongdvh.github.io/Profile/) |
+| **Lĩnh vực** | Ứng dụng AI · Phát triển website · Hướng dẫn kỹ năng AI |
 
 ## 🧰 Công nghệ mình sử dụng
 
@@ -43,25 +40,18 @@
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" alt="JavaScript" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/AI_Tools-93B8FF?style=for-the-badge&logo=openai&logoColor=111111" alt="AI tools" />
   <img src="https://img.shields.io/badge/OpenAI_Codex-111111?style=for-the-badge&logo=openai&logoColor=93B8FF" alt="OpenAI Codex" />
   <img src="https://img.shields.io/badge/Claude-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
 </p>
 
-## 🤖 AI — bạn đồng hành trong hành trình freelancer
+## 🤖 Công cụ AI đồng hành
 
-> **AI là bạn đồng hành xuyên suốt công việc của mình — từ làm rõ vấn đề, lên ý tưởng, lập kế hoạch đến phát triển và hoàn thiện sản phẩm.**
->
-> Mình định hướng công việc và quyết định cuối cùng; AI hỗ trợ mình xử lý các khâu phù hợp để làm nhanh hơn, học sâu hơn và tạo ra kết quả hữu ích.
-
-Mình làm việc theo hướng **freelancer**, kết hợp AI xuyên suốt quy trình để tự chủ từ tìm hiểu vấn đề, lên ý tưởng và lập kế hoạch đến phát triển website, xử lý vướng mắc và hoàn thiện sản phẩm.
-
-**AI hỗ trợ mình ở mọi khâu phù hợp; mình đặt mục tiêu, kiểm tra thông tin, đưa ra quyết định và chịu trách nhiệm với kết quả cuối cùng.**
+Claude và Codex hỗ trợ mình nghiên cứu, lên ý tưởng, xây dựng và rà soát sản phẩm. Mình vẫn là người xác định hướng đi, kiểm tra đầu ra và chịu trách nhiệm với kết quả cuối cùng.
 
 ## ✨ Câu chuyện của mình
 
-Mình là **sinh viên IT tại UTH** và làm freelancer theo hướng AI × Web. Mình dùng AI làm bạn đồng hành để biến ý tưởng thành website, đồng thời chia sẻ kỹ năng ứng dụng AI theo cách dễ hiểu và thiết thực. Các dự án sẽ được cập nhật khi hoàn thiện.
+Mình là **sinh viên IT tại UTH**. Mình thích biến ý tưởng thành sản phẩm web dễ sử dụng và chia sẻ cách ứng dụng công nghệ theo hướng thực tế.
 
 ## ⚡ Những điều mình tập trung
 
@@ -81,17 +71,14 @@ Mình là **sinh viên IT tại UTH** và làm freelancer theo hướng AI × We
 
 Mình sẽ tiếp tục bổ sung nội dung khi có sản phẩm và trải nghiệm mới:
 
-- Cập nhật các website và dự án đã hoàn thiện, kèm demo hoặc repository.
-- Chia sẻ ghi chú thực hành về AI và quá trình tạo website.
-- Chia sẻ thêm công cụ, kỹ năng và bài học từ công việc freelance.
+- Chia sẻ ghi chú thực hành về cách mình giải quyết công việc cùng AI.
+- Cập nhật thêm kỹ năng, công cụ và bài học rút ra trong quá trình làm sản phẩm.
 
 ## 🤝 Hợp tác cùng mình
 
 Mình nhận kết nối và trao đổi về **website, ứng dụng AI và tự động hóa quy trình**. Nếu bạn có một vấn đề cần giải quyết, ý tưởng muốn thử nghiệm hoặc cần người đồng hành phát triển sản phẩm, mình sẵn sàng cùng bạn làm rõ mục tiêu và tìm hướng triển khai phù hợp.
 
 **Bạn đang ấp ủ điều gì?** Gửi mình vài dòng về mục tiêu, đối tượng sử dụng và thời gian dự kiến — mình sẽ cùng bạn bắt đầu từ bước đầu tiên.
-
-[💬 Nhắn mình qua Telegram](https://t.me/hackatoo) · [💚 Kết nối qua Zalo](https://zalo.me/0399839304) · [✉️ Gửi email](mailto:duongdvh.py@gmail.com)
 
 ## 🚀 Dự án
 
