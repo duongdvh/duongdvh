@@ -41,11 +41,41 @@ flowchart LR
     K --> R
 ```
 
-**Cách mình phối hợp với AI:** AI giúp mở rộng lựa chọn và làm bản thử; mình chọn hướng, kiểm tra kết quả và chịu trách nhiệm với sản phẩm cuối.
+## AI hỗ trợ, quyết định vẫn ở bạn
 
-### Năng lực & công cụ
+| Cách dùng | Vai trò của AI | Vai trò của bạn |
+|---|---|---|
+| **Chatbot** | Trả lời câu hỏi, giải thích và gợi ý hướng làm. | Đối chiếu thông tin và chọn điều phù hợp. |
+| **Agent + tools** | Lập kế hoạch rồi thao tác qua công cụ trong phạm vi được cấp. | Đặt giới hạn, theo dõi và duyệt các bước quan trọng. |
+| **Tools + automation** | Lấy dữ liệu từ nguồn cụ thể; tự động hóa quy trình lặp lại. | Kiểm tra nguồn/kết quả và quyết định việc cần làm tiếp. |
 
-`Web` HTML · CSS · JavaScript · Node.js　 `Code` Python · Git　 `AI` Codex · Claude
+AI có thể sai. Công cụ giúp câu trả lời gắn với dữ liệu và thao tác cụ thể hơn, nhưng kết quả vẫn cần được kiểm chứng.
+
+## Năng lực & công cụ
+
+### Code & Web
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" alt="C sharp" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C plus plus" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</p>
+
+### AI tools
+
+<p>
+  <img src="https://img.shields.io/badge/Codex-111111?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI Codex" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
+</p>
+
+### Skills & workflow
+
+`Prompting` · `Dùng AI và tools` · `Phát triển web` · `Tạo nội dung` · `Chia nhỏ vấn đề` · `Tự động hóa việc lặp lại`
 
 ## Cách mình tiếp cận
 
