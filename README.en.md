@@ -38,6 +38,16 @@ flowchart LR
 
 Understand the problem → experiment with AI → check with people → improve. AI can be wrong; people retain responsibility for decisions.
 
+
+## Start with an idea
+
+```mermaid
+flowchart LR
+  I["Idea"] --> G["Share the goal"] --> T["Experiment with AI"] --> K["Validate"] --> R["Improve together"]
+```
+
+Have an idea to explore? [Open an Issue](https://github.com/duongdvh/duongdvh/issues) or reach out below.
+
 ## Looking for collaborators
 
 I'd love to connect with people interested in **using AI for practical work**: creators, designers, developers, testers, documentation writers, and people learning together. You don't need the same role—curiosity, constructive feedback, and respect for tool limitations matter.
@@ -49,4 +59,3 @@ I'd love to connect with people interested in **using AI for practical work**: c
 
 [Telegram · @hackato](https://t.me/hackatoo) · [Zalo](https://zalo.me/0399839304) · [Email](mailto:duongdvh.py@gmail.com)
 
-GitHub: [@duongdvh](https://github.com/duongdvh) · linked account [@hackato-duongdvh](https://github.com/hackato-duongdvh).
