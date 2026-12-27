@@ -1,97 +1,84 @@
 <div align="center">
 
-# 👋 Xin chào, mình là Đào Văn Hải Dương
+# Xin chào, mình là Đào Văn Hải Dương
 
-### Từ ý tưởng đến giá trị · AI đồng hành
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=21&pause=1000&color=93B8FF&center=true&vCenter=true&width=880&lines=Bi%E1%BA%BFn+%C3%BD+t%C6%B0%E1%BB%9Fng+th%C3%A0nh+gi%C3%A1+tr%E1%BB%8B;T%E1%BA%A1o+video%2C+website+v%C3%A0+n%E1%BB%99i+dung+s%E1%BB%91;Gi%E1%BA%A3i+quy%E1%BA%BFt+v%E1%BA%A5n+%C4%91%E1%BB%81+c%C3%B9ng+AI;Th%E1%BB%AD+nghi%E1%BB%87m%2C+x%C3%A2y+d%E1%BB%B1ng%2C+ho%C3%A0n+thi%E1%BB%87n" alt="Freelancer · AI · Web · Hợp tác" />
-</p>
+### Freelancer · AI × Web
 
 <p>
-<a href="https://duongdvh.github.io/Profile/"><img src="https://img.shields.io/badge/✦_XEM_PROFILE-73F5C5?style=for-the-badge&labelColor=0b1714" alt="Xem website profile" /></a>
-<a href="https://t.me/hackatoo"><img src="https://img.shields.io/badge/TRAO_ĐỔI_HỢP_TÁC-93B8FF?style=for-the-badge&labelColor=0b1714" alt="Trao đổi hợp tác qua Telegram" /></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=20&pause=1000&color=93B8FF&center=true&vCenter=true&width=820&lines=Bi%E1%BA%BFn+%C3%BD+t%C6%B0%E1%BB%9Fng+th%C3%A0nh+gi%C3%A1+tr%E1%BB%8B;T%E1%BA%A1o+video%2C+website+v%C3%A0+n%E1%BB%99i+dung+s%E1%BB%91;Gi%E1%BA%A3i+quy%E1%BA%BFt+v%E1%BA%A5n+%C4%91%E1%BB%81+c%C3%B9ng+AI;Th%E1%BB%AD+nghi%E1%BB%87m%2C+x%C3%A2y+d%E1%BB%B1ng%2C+ho%C3%A0n+thi%E1%BB%87n" alt="Biến ý tưởng thành giá trị · Tạo video và website · Giải quyết vấn đề cùng AI" />
 </p>
 
-<p><b>Bạn có ý tưởng? Mình cùng AI tìm cách biến nó thành giá trị thực tế.</b> Từ tạo video, website và nội dung số đến giải quyết vấn đề, AI đồng hành trong quá trình thử nghiệm và hoàn thiện. Mình định hướng, kiểm tra kết quả và chia sẻ cách ứng dụng AI dễ hiểu để bạn cũng có thể bắt đầu.</p>
+[XEM DỰ ÁN](https://github.com/duongdvh?tab=repositories) · [TRAO ĐỔI HỢP TÁC](https://t.me/hackatoo) · [WEBSITE PROFILE](https://duongdvh.github.io/Profile/)
+
+*Có ý tưởng? Mình cùng AI biến nó thành video, website, nội dung số hoặc giải pháp có ích.*
 
 </div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=800&size=24&pause=1000&color=73F5C5&center=true&vCenter=true&width=720&lines=HAI+DUONG;HACKATO+%C2%B7+%40hackato;Freelancer+%C2%B7+AI+%C3%97+Web" alt="Hải Dương · HACKATO · @hackato" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=800&size=22&pause=1000&color=73F5C5&center=true&vCenter=true&width=680&lines=HAI+DUONG;HACKATO+%C2%B7+%40hackato;Freelancer+%C2%B7+AI+%C3%97+Web" alt="HAI DUONG · HACKATO · @hackato · Freelancer AI × Web" />
 </p>
 
 ---
 
-## 👤 Thông tin cơ bản
+## Thông tin nhanh
 
-| | |
+| Định hướng | Công cụ đồng hành |
 |---|---|
-| **Họ tên** | Đào Văn Hải Dương |
-| **Biệt danh** | **HACKATO** · `@hackato` |
-| **Hiện tại** | Freelancer · AI × Web |
-| **Lĩnh vực** | Tạo video và nội dung số · Phát triển website · Giải quyết vấn đề bằng AI · Hướng dẫn kỹ năng AI |
+| Freelancer · AI × Web | Claude · Codex · Node.js |
 
-## 🧰 Công nghệ mình sử dụng
+## Từ ý tưởng đến giá trị cùng AI
 
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/OpenAI_Codex-111111?style=for-the-badge&logo=openai&logoColor=93B8FF" alt="OpenAI Codex" />
-  <img src="https://img.shields.io/badge/Claude-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-</p>
+```mermaid
+flowchart LR
+    I["Ý tưởng"] --> A["Cùng AI<br/>khám phá · thử · tạo"]
+    A --> V["Video & nội dung"]
+    A --> W["Website & sản phẩm"]
+    A --> S["Giải quyết vấn đề"]
+    A --> K["Chia sẻ kỹ năng AI"]
+    V --> R["Giá trị dùng được"]
+    W --> R
+    S --> R
+    K --> R
+```
 
-## 🤖 Từ ý tưởng đến giá trị cùng AI
+**Cách mình phối hợp với AI:** AI giúp mở rộng lựa chọn và làm bản thử; mình chọn hướng, kiểm tra kết quả và chịu trách nhiệm với sản phẩm cuối.
 
-Claude và Codex là những công cụ AI đồng hành trong quy trình của mình. Chỉ cần có ý tưởng, mình cùng AI tìm cách phát triển thành video, website, nội dung số hoặc giải pháp cho một vấn đề thực tế. AI hỗ trợ thử nghiệm và hoàn thiện; mình xác định hướng đi, kiểm tra đầu ra và chịu trách nhiệm với kết quả cuối cùng.
+### Năng lực & công cụ
 
-## ✨ Câu chuyện của mình
+`Web` HTML · CSS · JavaScript · Node.js　 `Code` Python · Git　 `AI` Codex · Claude
 
-Mình là **sinh viên IT tại UTH**. Mình quan tâm đến cách công nghệ giúp biến ý tưởng thành sản phẩm hữu ích và giúp mọi người giải quyết công việc thực tế.
+## Cách mình tiếp cận
 
-## ⚡ Những điều mình tập trung
+```mermaid
+flowchart LR
+    A["01 · Hiểu đúng<br/>Mục tiêu · người dùng"] --> B["02 · Thử cùng AI<br/>Ý tưởng · bản đầu"]
+    B --> C["03 · Kiểm tra<br/>Phản hồi · chất lượng"]
+    C --> D["04 · Hoàn thiện<br/>Chia sẻ · cải tiến"]
+```
 
-| ✦ Tạo sản phẩm | ✦ Chia sẻ kỹ năng | ✦ Học và thử nghiệm |
-|---|---|---|
-| Tạo video, website và nội dung số từ ý tưởng. | Tìm hướng xử lý vấn đề thực tế bằng AI. | Hướng dẫn kỹ năng AI và chia sẻ cách làm dễ áp dụng. |
+## Dự án đang phát triển
 
-## 🧭 Cách mình tiếp cận
-
-1. **Làm rõ mục tiêu** — hiểu nhu cầu, vấn đề và người sẽ sử dụng.
-2. **Thử nhanh với AI** — tạo bản đầu, kiểm tra hướng đi và điều chỉnh.
-3. **Hoàn thiện rồi chia sẻ** — quan tâm đến trải nghiệm, sự rõ ràng và khả năng áp dụng.
-
-> **Điểm mình theo đuổi:** làm cho AI dễ tiếp cận hơn bằng sản phẩm cụ thể và cách hướng dẫn gần gũi.
-
-## 🚀 Dự án đã và đang phát triển
-
-| Tên dự án | Mục tiêu hướng đến |
+| Dự án | Mục tiêu |
 |---|---|
-| **[SkillLoop](https://github.com/duongdvh/SkillLoop)** · _Đang phát triển_ | Giúp mọi người học kỹ năng qua mục tiêu nhỏ, lộ trình thực hành, AI Coach và cộng đồng; hướng tới lưu tiến độ khi cấu hình Supabase. |
-| **[Gọn](https://github.com/duongdvh/Gon)** · _Đã phát hành bản web · đang mở rộng_ | Gom tiện ích số và công cụ Idea → AI vào một website dễ dùng, ưu tiên riêng tư và xử lý tệp ngay trên thiết bị. [Mở website](https://duongdvh.github.io/Gon/). |
+| [**SkillLoop**](https://github.com/duongdvh/SkillLoop) · Đang phát triển | Học kỹ năng qua mục tiêu nhỏ, lộ trình thực hành và AI Coach. |
+| [**Gọn**](https://github.com/duongdvh/Gon) · Đang mở rộng | Tiện ích số gọn nhẹ, ưu tiên riêng tư và xử lý ngay trên thiết bị. [Mở website](https://duongdvh.github.io/Gon/). |
 
-## 🧭 Kế hoạch mở · tìm người đồng hành
+## Ý tưởng mở · tìm người đồng hành
 
-Các mục dưới đây là **hướng đề xuất để cùng thử nghiệm**, chưa phải dự án đã phát hành. Mình muốn gặp người có ý tưởng, vấn đề thực tế hoặc kinh nghiệm phù hợp để cùng xác định bước đầu.
+Đây là các hướng cùng thử nghiệm, **chưa phải sản phẩm đã phát hành**.
 
-| Hướng dự án | Mục tiêu & cách có thể đồng hành |
+| Hướng | Bước có thể cùng làm |
 |---|---|
-| **Video & nội dung cùng AI** · _Ý tưởng mở_ | Cùng người sáng tạo hoặc đội nhóm thử quy trình biến ý tưởng thành video và nội dung số. Có thể đồng hành từ việc chọn câu chuyện, cách thể hiện đến thử nghiệm nội dung. |
-| **Tiện ích AI cho công việc** · _Ý tưởng mở_ | Tìm một việc lặp lại trong học tập hoặc công việc, rồi thử dùng AI và web để đơn giản hóa. Mình muốn nghe vấn đề thực tế từ người dùng tiềm năng. |
-| **Chia sẻ kỹ năng AI thực hành** · _Kế hoạch mở_ | Cùng xây dựng nội dung hướng dẫn dễ áp dụng cho người mới, chọn chủ đề thực tế hoặc tổ chức buổi chia sẻ. |
+| **Video & nội dung cùng AI** | Thử quy trình từ câu chuyện đến nội dung hoàn chỉnh. |
+| **Tiện ích AI cho công việc** | Chọn một việc lặp lại và cùng tìm cách làm gọn hơn. |
+| **Chia sẻ kỹ năng AI** | Tạo hướng dẫn thực hành dễ hiểu cho người mới. |
 
-## 🤝 Hợp tác cùng mình
+## Cùng bắt đầu từ một ý tưởng
 
-Mình nhận kết nối về **tạo video, nội dung số, website và ứng dụng AI để giải quyết vấn đề**. Nếu bạn có ý tưởng hoặc công việc muốn cải thiện, mình sẵn sàng cùng bạn làm rõ mục tiêu, thử hướng phù hợp và đưa ý tưởng tiến gần hơn đến kết quả mong muốn.
+Bạn đang muốn tạo nội dung, xây website hay cải thiện một công việc bằng AI? Gửi mình mục tiêu và điều đang vướng — mình cùng tìm bước đầu tiên.
 
-**Bạn đang ấp ủ điều gì?** Gửi mình vài dòng về mục tiêu, đối tượng sử dụng và thời gian dự kiến — mình sẽ cùng bạn bắt đầu từ bước đầu tiên.
+[Trao đổi qua Telegram](https://t.me/hackatoo) · [Xem các repository](https://github.com/duongdvh?tab=repositories)
 
-[Khám phá các repository khác](https://github.com/duongdvh?tab=repositories).
+## Kết nối
 
-## 📬 Kết nối với mình
-
-[Telegram · @hackatoo](https://t.me/hackatoo) · [Kết nối qua Zalo](https://zalo.me/0399839304) · [Email · duongdvh.py@gmail.com](mailto:duongdvh.py@gmail.com) · [Website profile](https://duongdvh.github.io/Profile/) · [GitHub · @duongdvh](https://github.com/duongdvh)
+[Telegram · @hackatoo](https://t.me/hackatoo) · [Kết nối qua Zalo](https://zalo.me/0399839304) · [Email](mailto:duongdvh.py@gmail.com) · [Website profile](https://duongdvh.github.io/Profile/)
