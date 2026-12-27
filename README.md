@@ -28,7 +28,7 @@
 
 | Định hướng | Công cụ đồng hành |
 |---|---|
-| Freelancer | All things IT & AI · Claude · Codex · Node.js |
+| Freelancer · All things IT & AI | Claude · Codex · Node.js |
 
 ## Từ ý tưởng đến giá trị cùng AI
 
