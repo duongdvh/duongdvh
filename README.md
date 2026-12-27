@@ -107,7 +107,6 @@ flowchart LR
 |---|---|
 | [**SkillLoop**](https://github.com/duongdvh/SkillLoop) · Đang phát triển | Học kỹ năng qua mục tiêu nhỏ, lộ trình thực hành và AI Coach. |
 | [**Gọn**](https://github.com/duongdvh/Gon) · Đang mở rộng | Tiện ích số gọn nhẹ, ưu tiên riêng tư và xử lý ngay trên thiết bị. [Mở website](https://duongdvh.github.io/Gon/). |
-
 | [**Creator Auto Studio**](https://github.com/duongdvh/Creator-Auto-Studio) | Ứng dụng tạo video ngắn, quản lý AI Skills và lập lịch nội dung. |
 | [**Đếm Ngày Yêu**](https://github.com/duongdvh/DemNgayYeu) | Nhật ký cặp đôi với bộ đếm ngày, kỷ niệm và hoạt động chung. [Mở website](https://duongdvh.github.io/DemNgayYeu/). |
 
