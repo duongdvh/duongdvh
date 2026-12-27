@@ -107,7 +107,6 @@ flowchart LR
 |---|---|
 | [**SkillLoop**](https://github.com/duongdvh/SkillLoop) · In development | Help people learn through small goals, practice roadmaps, and an AI Coach. |
 | [**Gọn**](https://github.com/duongdvh/Gon) · Growing | Simple digital utilities with a focus on privacy and on-device file processing. [Open the website](https://duongdvh.github.io/Gon/). |
-
 | [**Creator Auto Studio**](https://github.com/duongdvh/Creator-Auto-Studio) | A desktop app for short videos, AI Skills and content scheduling. |
 | [**Đếm Ngày Yêu**](https://github.com/duongdvh/DemNgayYeu) | A couple's diary with a day counter, memories and shared activities. [Open the website](https://duongdvh.github.io/DemNgayYeu/). |
 
