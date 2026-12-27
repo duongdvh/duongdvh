@@ -67,12 +67,12 @@ Mình là **sinh viên IT tại UTH**. Mình quan tâm đến cách công nghệ
 
 > **Điểm mình theo đuổi:** làm cho AI dễ tiếp cận hơn bằng sản phẩm cụ thể và cách hướng dẫn gần gũi.
 
-## 🗓️ Sắp tới
+## 🚀 Dự án sắp tới và mục tiêu
 
-Mình sẽ tiếp tục bổ sung nội dung khi có sản phẩm và trải nghiệm mới:
-
-- Chia sẻ ghi chú thực hành về cách mình giải quyết công việc cùng AI.
-- Cập nhật thêm kỹ năng, công cụ và bài học rút ra trong quá trình làm sản phẩm.
+| Tên dự án | Mục tiêu hướng đến |
+|---|---|
+| **[SkillLoop](https://github.com/duongdvh/SkillLoop)** · _Đang hoàn thiện_ | Giúp mọi người học kỹ năng qua mục tiêu nhỏ, lộ trình thực hành, AI Coach và cộng đồng; hướng tới lưu tiến độ khi cấu hình Supabase. |
+| **[Gọn](https://github.com/duongdvh/Gon)** · _Đang mở rộng_ | Gom tiện ích số và công cụ Idea → AI vào một website dễ dùng, ưu tiên riêng tư và xử lý tệp ngay trên thiết bị. [Mở website](https://duongdvh.github.io/Gon/). |
 
 ## 🤝 Hợp tác cùng mình
 
@@ -80,12 +80,7 @@ Mình nhận kết nối về **tạo video, nội dung số, website và ứng 
 
 **Bạn đang ấp ủ điều gì?** Gửi mình vài dòng về mục tiêu, đối tượng sử dụng và thời gian dự kiến — mình sẽ cùng bạn bắt đầu từ bước đầu tiên.
 
-## 🚀 Dự án nổi bật
-
-- **[SkillLoop](https://github.com/duongdvh/SkillLoop)** — cộng đồng học kỹ năng qua dự án thực hành, lộ trình nhỏ và AI Coach. Có chế độ xem trước; tài khoản và dữ liệu lưu lâu dài cần cấu hình Supabase.
-- **[Gọn](https://github.com/duongdvh/Gon)** — bộ tiện ích web miễn phí, ưu tiên quyền riêng tư: tạo prompt/kế hoạch từ ý tưởng, xử lý văn bản, PDF, ảnh, QR và nhiều việc thường ngày. [Mở website Gọn](https://duongdvh.github.io/Gon/).
-
-[Khám phá toàn bộ repository](https://github.com/duongdvh?tab=repositories).
+[Khám phá các repository khác](https://github.com/duongdvh?tab=repositories).
 
 ## 📬 Kết nối với mình
 
