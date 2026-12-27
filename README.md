@@ -73,9 +73,18 @@ AI có thể sai. Công cụ giúp câu trả lời gắn với dữ liệu và 
   <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
 </p>
 
-### Skills & workflow
+### Kỹ năng & quy trình làm việc
 
-`Prompting` · `Dùng AI và tools` · `Phát triển web` · `Tạo nội dung` · `Chia nhỏ vấn đề` · `Tự động hóa việc lặp lại`
+<p align="center">
+  <img src="https://img.shields.io/badge/01-Prompting-5578E8?style=for-the-badge" alt="Prompting" />
+  <img src="https://img.shields.io/badge/02-AI_%2B_Tools-7657D5?style=for-the-badge" alt="Dùng AI và công cụ" />
+  <img src="https://img.shields.io/badge/03-Ph%C3%A1t_tri%E1%BB%83n_web-258DAB?style=for-the-badge" alt="Phát triển web" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/04-T%E1%BA%A1o_n%E1%BB%99i_dung-C2763C?style=for-the-badge" alt="Tạo nội dung" />
+  <img src="https://img.shields.io/badge/05-Chia_nh%E1%BB%8F_v%E1%BA%A5n_%C4%91%E1%BB%81-3B927A?style=for-the-badge" alt="Chia nhỏ vấn đề" />
+  <img src="https://img.shields.io/badge/06-T%E1%BB%B1_%C4%91%E1%BB%99ng_h%C3%B3a-3977A5?style=for-the-badge" alt="Tự động hóa việc lặp lại" />
+</p>
 
 ## Cách mình tiếp cận
 
