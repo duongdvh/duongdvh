@@ -58,4 +58,3 @@ Mình muốn kết nối với người thích **dùng AI để làm việc th�
 ## Kết nối
 
 [Telegram · @hackato](https://t.me/hackatoo) · [Zalo](https://zalo.me/0399839304) · [Email](mailto:duongdvh.py@gmail.com)
-

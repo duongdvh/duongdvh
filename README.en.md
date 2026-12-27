@@ -58,4 +58,3 @@ I'd love to connect with people interested in **using AI for practical work**: c
 ## Connect
 
 [Telegram · @hackato](https://t.me/hackatoo) · [Zalo](https://zalo.me/0399839304) · [Email](mailto:duongdvh.py@gmail.com)
-
