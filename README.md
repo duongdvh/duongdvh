@@ -67,12 +67,22 @@ Mình là **sinh viên IT tại UTH**. Mình quan tâm đến cách công nghệ
 
 > **Điểm mình theo đuổi:** làm cho AI dễ tiếp cận hơn bằng sản phẩm cụ thể và cách hướng dẫn gần gũi.
 
-## 🚀 Dự án sắp tới và mục tiêu
+## 🚀 Dự án đã và đang phát triển
 
 | Tên dự án | Mục tiêu hướng đến |
 |---|---|
-| **[SkillLoop](https://github.com/duongdvh/SkillLoop)** · _Đang hoàn thiện_ | Giúp mọi người học kỹ năng qua mục tiêu nhỏ, lộ trình thực hành, AI Coach và cộng đồng; hướng tới lưu tiến độ khi cấu hình Supabase. |
-| **[Gọn](https://github.com/duongdvh/Gon)** · _Đang mở rộng_ | Gom tiện ích số và công cụ Idea → AI vào một website dễ dùng, ưu tiên riêng tư và xử lý tệp ngay trên thiết bị. [Mở website](https://duongdvh.github.io/Gon/). |
+| **[SkillLoop](https://github.com/duongdvh/SkillLoop)** · _Đang phát triển_ | Giúp mọi người học kỹ năng qua mục tiêu nhỏ, lộ trình thực hành, AI Coach và cộng đồng; hướng tới lưu tiến độ khi cấu hình Supabase. |
+| **[Gọn](https://github.com/duongdvh/Gon)** · _Đã có bản dùng thử · tiếp tục mở rộng_ | Gom tiện ích số và công cụ Idea → AI vào một website dễ dùng, ưu tiên riêng tư và xử lý tệp ngay trên thiết bị. [Mở website](https://duongdvh.github.io/Gon/). |
+
+## 🧭 Kế hoạch mở · tìm người đồng hành
+
+Các mục dưới đây là **hướng đề xuất để cùng thử nghiệm**, chưa phải dự án đã phát hành. Mình muốn gặp người có ý tưởng, vấn đề thực tế hoặc kinh nghiệm phù hợp để cùng xác định bước đầu.
+
+| Hướng dự án | Mục tiêu & cách có thể đồng hành |
+|---|---|
+| **Video & nội dung cùng AI** · _Ý tưởng mở_ | Cùng người sáng tạo hoặc đội nhóm thử quy trình biến ý tưởng thành video và nội dung số. Có thể đồng hành từ việc chọn câu chuyện, cách thể hiện đến thử nghiệm nội dung. |
+| **Tiện ích AI cho công việc** · _Ý tưởng mở_ | Tìm một việc lặp lại trong học tập hoặc công việc, rồi thử dùng AI và web để đơn giản hóa. Mình muốn nghe vấn đề thực tế từ người dùng tiềm năng. |
+| **Chia sẻ kỹ năng AI thực hành** · _Kế hoạch mở_ | Cùng xây dựng nội dung hướng dẫn dễ áp dụng cho người mới, chọn chủ đề thực tế hoặc tổ chức buổi chia sẻ. |
 
 ## 🤝 Hợp tác cùng mình
 
