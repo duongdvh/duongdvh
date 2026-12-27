@@ -79,4 +79,4 @@ These are directions to explore together, **not released products**.
 <a id="connect"></a>
 ## Connect
 
-[Telegram · @hackato](https://t.me/hackatoo) · [Email](mailto:duongdvh.py@gmail.com)
+[Telegram · @hackato](https://t.me/hackatoo) · [duongdvh.py@gmail.com](mailto:duongdvh.py@gmail.com)
