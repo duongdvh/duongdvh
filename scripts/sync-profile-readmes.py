@@ -22,10 +22,10 @@ def main() -> int:
             print(f"Missing README source block: {language}", file=sys.stderr)
             return 1
         body_start = start + len(start_marker)
-        blocks[language] = source[body_start:end].strip("\\r\\n") + "\\n"
+        blocks[language] = source[body_start:end].strip() + chr(10)
 
     for language, destination in OUTPUTS.items():
-        destination.write_text(blocks[language], encoding="utf-8", newline="\\n")
+        destination.write_text(blocks[language], encoding="utf-8")
         print(f"Updated {destination.relative_to(ROOT)}")
 
     return 0
