@@ -122,16 +122,6 @@ flowchart LR
 | **Tiện ích AI cho công việc** | Chọn một việc lặp lại và cùng tìm cách làm gọn hơn. |
 | **Chia sẻ kỹ năng AI** | Tạo hướng dẫn thực hành dễ hiểu cho người mới. |
 
-## Cùng bắt đầu từ một ý tưởng
-
-```mermaid
-flowchart LR
-    A["Ý tưởng"] --> B["Chia sẻ mục tiêu"]
-    B --> C["Cùng AI thử nghiệm"]
-    C --> D["Kiểm chứng"]
-    D --> E["Cùng hoàn thiện"]
-```
-
 <a id="ket-noi"></a>
 ## Kết nối
 
@@ -252,16 +242,6 @@ These are directions to explore together, **not released products**.
 | **Video & content with AI** | Explore a workflow from an initial story to finished content. |
 | **AI tools for everyday work** | Pick a repetitive task and find a simpler way to handle it. |
 | **Practical AI skills sharing** | Create clear, hands-on guides for people getting started. |
-
-## Let's collaborate
-
-```mermaid
-flowchart LR
-    A["Idea"] --> B["Share the goal"]
-    B --> C["Experiment with AI"]
-    C --> D["Validate"]
-    D --> E["Improve together"]
-```
 
 <a id="connect"></a>
 ## Connect
