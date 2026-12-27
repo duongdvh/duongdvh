@@ -48,6 +48,16 @@ flowchart LR
 
 Hiểu vấn đề → thử cùng AI → kiểm tra với người dùng → cải thiện. AI có thể sai; con người vẫn quyết định và chịu trách nhiệm.
 
+
+## Cùng bắt đầu từ một ý tưởng
+
+```mermaid
+flowchart LR
+  I["Ý tưởng"] --> G["Chia sẻ mục tiêu"] --> T["Cùng AI thử nghiệm"] --> K["Kiểm chứng"] --> R["Cùng hoàn thiện"]
+```
+
+Có ý tưởng muốn thử? [Mở Issue](https://github.com/duongdvh/duongdvh/issues) hoặc liên hệ bên dưới để cùng bắt đầu.
+
 ## Tìm người cùng hướng
 
 Mình muốn kết nối với người thích **dùng AI để làm việc thực tế**: người làm nội dung/video, thiết kế, lập trình, kiểm thử, viết tài liệu hoặc người mới muốn cùng học. Không cần cùng một vai trò; điều quan trọng là sẵn sàng thử, đưa phản hồi cụ thể và tôn trọng giới hạn của công cụ.
@@ -58,8 +68,6 @@ Mình muốn kết nối với người thích **dùng AI để làm việc th�
 ## Kết nối
 
 [Telegram · @hackato](https://t.me/hackatoo) · [Zalo](https://zalo.me/0399839304) · [Email](mailto:duongdvh.py@gmail.com)
-
-GitHub: [@duongdvh](https://github.com/duongdvh) · tài khoản liên kết [@hackato-duongdvh](https://github.com/hackato-duongdvh).
 <!-- README:vi:end -->
 
 <!-- README:en:start -->
@@ -103,6 +111,16 @@ flowchart LR
 
 Understand the problem → experiment with AI → check with people → improve. AI can be wrong; people retain responsibility for decisions.
 
+
+## Start with an idea
+
+```mermaid
+flowchart LR
+  I["Idea"] --> G["Share the goal"] --> T["Experiment with AI"] --> K["Validate"] --> R["Improve together"]
+```
+
+Have an idea to explore? [Open an Issue](https://github.com/duongdvh/duongdvh/issues) or reach out below.
+
 ## Looking for collaborators
 
 I'd love to connect with people interested in **using AI for practical work**: creators, designers, developers, testers, documentation writers, and people learning together. You don't need the same role—curiosity, constructive feedback, and respect for tool limitations matter.
@@ -113,6 +131,4 @@ I'd love to connect with people interested in **using AI for practical work**: c
 ## Connect
 
 [Telegram · @hackato](https://t.me/hackatoo) · [Zalo](https://zalo.me/0399839304) · [Email](mailto:duongdvh.py@gmail.com)
-
-GitHub: [@duongdvh](https://github.com/duongdvh) · linked account [@hackato-duongdvh](https://github.com/hackato-duongdvh).
 <!-- README:en:end -->
