@@ -6,13 +6,13 @@
 
 # Xin chào, mình là Đào Văn Hải Dương
 
-### Freelancer · AI × Web
+### Freelancer | All things IT & AI
 
 <p>
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=20&pause=1000&color=93B8FF&center=true&vCenter=true&width=820&lines=Bi%E1%BA%BFn+%C3%BD+t%C6%B0%E1%BB%9Fng+th%C3%A0nh+gi%C3%A1+tr%E1%BB%8B;T%E1%BA%A1o+video%2C+website+v%C3%A0+n%E1%BB%99i+dung+s%E1%BB%91;Gi%E1%BA%A3i+quy%E1%BA%BFt+v%E1%BA%A5n+%C4%91%E1%BB%81+c%C3%B9ng+AI;Th%E1%BB%AD+nghi%E1%BB%87m%2C+x%C3%A2y+d%E1%BB%B1ng%2C+ho%C3%A0n+thi%E1%BB%87n" alt="Biến ý tưởng thành giá trị · Tạo video và website · Giải quyết vấn đề cùng AI" />
 </p>
 
-[XEM DỰ ÁN](https://github.com/duongdvh?tab=repositories) · [KẾT NỐI](#ket-noi)
+[XEM DỰ ÁN](https://github.com/duongdvh?tab=repositories) · [WEBSITE PROFILE](https://duongdvh.github.io/Profile/) · [KẾT NỐI](#ket-noi)
 
 *Có ý tưởng? Mình cùng AI biến nó thành video, website, nội dung số hoặc giải pháp có ích.*
 
@@ -28,7 +28,7 @@
 
 | Định hướng | Công cụ đồng hành |
 |---|---|
-| Freelancer · AI × Web | Claude · Codex · Node.js |
+| Freelancer | All things IT & AI · Claude · Codex · Node.js |
 
 ## Từ ý tưởng đến giá trị cùng AI
 
@@ -53,7 +53,7 @@ flowchart LR
 | **Agent + công cụ** | Lên kế hoạch và thao tác trong phạm vi được cho phép. | Đặt giới hạn, theo dõi và duyệt các bước quan trọng. |
 | **Công cụ + tự động hóa** | Lấy dữ liệu từ nguồn cụ thể và tự động hóa việc lặp lại. | Kiểm tra nguồn, kết quả và quyết định bước tiếp theo. |
 
-AI có thể sai. Công cụ giúp câu trả lời gắn với dữ liệu và thao tác cụ thể hơn, nhưng kết quả vẫn cần được kiểm chứng.
+> **AI có thể sai.** Công cụ giúp câu trả lời gắn với dữ liệu và thao tác cụ thể hơn, nhưng kết quả vẫn cần được kiểm chứng.
 
 ## Năng lực & công cụ
 
@@ -118,9 +118,9 @@ flowchart LR
 
 ## Cùng bắt đầu từ một ý tưởng
 
-Bạn muốn phát triển ý tưởng, tạo nội dung hay giải quyết một công việc bằng AI? Hãy chọn kênh phù hợp tại mục **Kết nối** bên dưới và gửi mình mục tiêu cùng điều bạn đang vướng.
+**Bạn muốn phát triển ý tưởng, tạo nội dung hay giải quyết một công việc bằng AI?** Hãy chọn kênh phù hợp tại mục **Kết nối** bên dưới và gửi mình mục tiêu cùng điều bạn đang vướng.
 
 <a id="ket-noi"></a>
 ## Kết nối
 
-[Telegram · @hackato](https://t.me/hackatoo) · [Zalo](https://zalo.me/0399839304) · [Email](mailto:duongdvh.py@gmail.com) · [Website profile](https://duongdvh.github.io/Profile/)
+[Telegram · @hackato](https://t.me/hackatoo) · [Zalo](https://zalo.me/0399839304) · [Email](mailto:duongdvh.py@gmail.com)

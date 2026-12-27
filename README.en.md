@@ -12,7 +12,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=20&pause=1000&color=93B8FF&center=true&vCenter=true&width=820&lines=Turning+ideas+into+value;Creating+videos%2C+websites+and+digital+content;Solving+problems+with+AI;Experimenting%2C+building%2C+refining" alt="Turning ideas into value with AI" />
 </p>
 
-[EXPLORE PROJECTS](https://github.com/duongdvh?tab=repositories) · [CONNECT](#connect)
+[EXPLORE PROJECTS](https://github.com/duongdvh?tab=repositories) · [PROFILE WEBSITE](https://duongdvh.github.io/Profile/) · [CONNECT](#connect)
 
 *Have an idea? I work with AI to turn it into a video, website, digital content, or a useful solution.*
 
@@ -28,7 +28,7 @@
 
 | Focus | AI companions |
 |---|---|
-| Freelancer · AI × Web | Claude · Codex · Node.js |
+| Freelancer | All things IT & AI | Claude · Codex · Node.js |
 
 ## From idea to value with AI
 
@@ -53,7 +53,7 @@ flowchart LR
 | **Agent + tools** | Plans and acts through tools within the permissions it receives. | Set boundaries, monitor activity, and review important steps. |
 | **Tools + automation** | Retrieves specific information and automates repeatable workflows. | Check sources and results, then decide what happens next. |
 
-AI can be wrong. Tools can ground answers in specific data and perform concrete actions, but the results still need to be checked.
+> **AI can be wrong.** Tools can ground answers in specific data and perform concrete actions, but the results still need to be checked.
 
 ## Skills & tools
 
@@ -118,9 +118,9 @@ These are directions to explore together, **not released products**.
 
 ## Let's collaborate
 
-Have an idea for AI-powered content or a task you'd like to improve? Choose a channel in the **Connect** section below and share your goal and current challenge.
+**Want to develop an idea, create content, or solve a task with AI?** Choose a suitable channel in the **Connect** section below and share your goal and current challenge.
 
 <a id="connect"></a>
 ## Connect
 
-[Telegram · @hackato](https://t.me/hackatoo) · [Zalo](https://zalo.me/0399839304) · [Email](mailto:duongdvh.py@gmail.com) · [Profile website](https://duongdvh.github.io/Profile/)
+[Telegram · @hackato](https://t.me/hackatoo) · [Zalo](https://zalo.me/0399839304) · [Email](mailto:duongdvh.py@gmail.com)
