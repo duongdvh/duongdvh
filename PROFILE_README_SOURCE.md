@@ -8,7 +8,7 @@ Chỉnh nội dung trong đúng khối ngôn ngữ bên dưới, sau đó commit
 - `README.md` và `README.en.md` là file được tạo tự động; thay đổi trực tiếp ở đó sẽ bị ghi đè khi nguồn chạy.
 
 <!-- README:vi:start -->
-[English](./README.en.md) · [Website profile](https://duongdvh.github.io/Profile/) · [Kết nối](#ket-noi)
+[English](./README.en.md) · [Website profile](https://duongdvh.github.io/Profile/) · [Kết nối](#kết-nối)
 
 # Chào, mình là Đào Văn Hải Dương
 

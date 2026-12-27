@@ -1,4 +1,4 @@
-[English](./README.en.md) · [Website profile](https://duongdvh.github.io/Profile/) · [Kết nối](#ket-noi)
+[English](./README.en.md) · [Website profile](https://duongdvh.github.io/Profile/) · [Kết nối](#kết-nối)
 
 # Chào, mình là Đào Văn Hải Dương
 
