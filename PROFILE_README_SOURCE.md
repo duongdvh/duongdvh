@@ -50,11 +50,11 @@ flowchart LR
 
 ## AI hỗ trợ, quyết định vẫn ở bạn
 
-| Cách dùng | Vai trò của AI | Vai trò của bạn |
-|---|---|---|
-| **Chatbot** | Trả lời câu hỏi, giải thích và gợi ý hướng làm. | Đối chiếu thông tin và chọn điều phù hợp. |
-| **Agent + công cụ** | Lên kế hoạch và thao tác trong phạm vi được cho phép. | Đặt giới hạn, theo dõi và duyệt các bước quan trọng. |
-| **Công cụ + tự động hóa** | Lấy dữ liệu từ nguồn cụ thể và tự động hóa việc lặp lại. | Kiểm tra nguồn, kết quả và quyết định bước tiếp theo. |
+| Cách dùng | Vai trò của AI | Vai trò của bạn | Ví dụ |
+|---|---|---|---|
+| **Chatbot** | Trả lời câu hỏi, giải thích và gợi ý hướng làm. | Đối chiếu thông tin và chọn điều phù hợp. | <img src="https://registry.npmmirror.com/@lobehub/icons-static-svg/latest/files/icons/openai.svg" width="24" height="24" alt="ChatGPT" title="ChatGPT" /> <img src="https://registry.npmmirror.com/@lobehub/icons-static-svg/latest/files/icons/claude-color.svg" width="24" height="24" alt="Claude" title="Claude" /> <img src="https://registry.npmmirror.com/@lobehub/icons-static-svg/latest/files/icons/gemini-color.svg" width="24" height="24" alt="Gemini" title="Gemini" /> |
+| **Agent + công cụ** | Lên kế hoạch và thao tác trong phạm vi được cho phép. | Đặt giới hạn, theo dõi và duyệt các bước quan trọng. | <img src="https://registry.npmmirror.com/@lobehub/icons-static-svg/latest/files/icons/openai.svg" width="24" height="24" alt="Codex" title="Codex" /> <img src="https://registry.npmmirror.com/@lobehub/icons-static-svg/latest/files/icons/claudecode-color.svg" width="24" height="24" alt="Claude Code" title="Claude Code" /> |
+| **Công cụ + tự động hóa** | Lấy dữ liệu từ nguồn cụ thể và tự động hóa việc lặp lại. | Kiểm tra nguồn, kết quả và quyết định bước tiếp theo. | <img src="https://registry.npmmirror.com/@lobehub/icons-static-svg/latest/files/icons/copilot-color.svg" width="24" height="24" alt="Microsoft Copilot" title="Microsoft Copilot" /> <img src="https://registry.npmmirror.com/@lobehub/icons-static-svg/latest/files/icons/gemini-color.svg" width="24" height="24" alt="Gemini" title="Gemini" /> |
 
 > **AI có thể sai.** Công cụ giúp câu trả lời gắn với dữ liệu và thao tác cụ thể hơn, nhưng kết quả vẫn cần được kiểm chứng.
 
@@ -86,42 +86,10 @@ flowchart LR
 | **Tiện ích AI cho công việc** | Chọn một việc lặp lại và cùng tìm cách làm gọn hơn. |
 | **Chia sẻ kỹ năng AI** | Tạo hướng dẫn thực hành dễ hiểu cho người mới. |
 
-## Năng lực & công cụ
-
-<details open>
-<summary><strong>AI tools · Chatbot & Agent</strong></summary>
-
-| Nhóm | Công cụ |
-|---|---|
-| Chatbot | <img src="https://registry.npmmirror.com/@lobehub/icons-static-svg/latest/files/icons/openai.svg" width="32" height="32" alt="ChatGPT" title="ChatGPT" /> <img src="https://registry.npmmirror.com/@lobehub/icons-static-svg/latest/files/icons/claude-color.svg" width="32" height="32" alt="Claude" title="Claude" /> <img src="https://registry.npmmirror.com/@lobehub/icons-static-svg/latest/files/icons/gemini-color.svg" width="32" height="32" alt="Gemini" title="Gemini" /> <img src="https://registry.npmmirror.com/@lobehub/icons-static-svg/latest/files/icons/copilot-color.svg" width="32" height="32" alt="Microsoft Copilot" title="Microsoft Copilot" /> <img src="https://registry.npmmirror.com/@lobehub/icons-static-svg/latest/files/icons/perplexity-color.svg" width="32" height="32" alt="Perplexity" title="Perplexity" /> <img src="https://registry.npmmirror.com/@lobehub/icons-static-svg/latest/files/icons/deepseek-color.svg" width="32" height="32" alt="DeepSeek" title="DeepSeek" /> <img src="https://registry.npmmirror.com/@lobehub/icons-static-svg/latest/files/icons/grok.svg" width="32" height="32" alt="Grok" title="Grok" /> |
-| Coding agents | <img src="https://registry.npmmirror.com/@lobehub/icons-static-svg/latest/files/icons/openai.svg" width="32" height="32" alt="Codex" title="Codex" /> <img src="https://registry.npmmirror.com/@lobehub/icons-static-svg/latest/files/icons/claudecode-color.svg" width="32" height="32" alt="Claude Code" title="Claude Code" /> <img src="https://cdn.simpleicons.org/githubcopilot/8B949E" width="32" height="32" alt="GitHub Copilot" title="GitHub Copilot" /> <img src="https://registry.npmmirror.com/@lobehub/icons-static-svg/latest/files/icons/cursor.svg" width="32" height="32" alt="Cursor" title="Cursor" /> <img src="https://registry.npmmirror.com/@lobehub/icons-static-svg/latest/files/icons/gemini-color.svg" width="32" height="32" alt="Gemini CLI" title="Gemini CLI" /> <img src="https://img.shields.io/badge/OC-555555?style=flat-square" width="32" height="32" alt="OpenCode" title="OpenCode" /> <img src="https://registry.npmmirror.com/@lobehub/icons-static-svg/latest/files/icons/antigravity-color.svg" width="32" height="32" alt="Google Antigravity" title="Google Antigravity" /> |
-
-</details>
-
-<details>
-<summary><strong>Full-stack · Frontend · Backend</strong></summary>
-
-| Nhóm | Công nghệ |
-|---|---|
-| Frontend | <img src="https://skillicons.dev/icons?i=html&theme=dark" width="32" height="32" alt="HTML5" title="HTML5" /> <img src="https://skillicons.dev/icons?i=css&theme=dark" width="32" height="32" alt="CSS3" title="CSS3" /> <img src="https://skillicons.dev/icons?i=js&theme=dark" width="32" height="32" alt="JavaScript" title="JavaScript" /> <img src="https://skillicons.dev/icons?i=ts&theme=dark" width="32" height="32" alt="TypeScript" title="TypeScript" /> <img src="https://skillicons.dev/icons?i=react&theme=dark" width="32" height="32" alt="React" title="React" /> <img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="32" height="32" alt="Next.js" title="Next.js" /> <img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="32" height="32" alt="Tailwind CSS" title="Tailwind CSS" /> |
-| Backend & Database | <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="32" height="32" alt="Node.js" title="Node.js" /> <img src="https://skillicons.dev/icons?i=express&theme=dark" width="32" height="32" alt="Express" title="Express" /> <img src="https://skillicons.dev/icons?i=py&theme=dark" width="32" height="32" alt="Python" title="Python" /> <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="32" height="32" alt="FastAPI" title="FastAPI" /> <img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="32" height="32" alt="PostgreSQL" title="PostgreSQL" /> <img src="https://skillicons.dev/icons?i=supabase&theme=dark" width="32" height="32" alt="Supabase" title="Supabase" /> <img src="https://skillicons.dev/icons?i=cs&theme=dark" width="32" height="32" alt="C#" title="C#" /> <img src="https://skillicons.dev/icons?i=cpp&theme=dark" width="32" height="32" alt="C++" title="C++" /> |
-
-</details>
-
-<details>
-<summary><strong>Công cụ phát triển · Terminal · Thiết kế</strong></summary>
-
-| Nhóm | Công cụ |
-|---|---|
-| Dev & Terminal | <img src="https://skillicons.dev/icons?i=git&theme=dark" width="32" height="32" alt="Git" title="Git" /> <img src="https://skillicons.dev/icons?i=github&theme=dark" width="32" height="32" alt="GitHub" title="GitHub" /> <img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="32" height="32" alt="VS Code" title="VS Code" /> <img src="https://img.shields.io/badge/%3E_-222222?style=flat-square" width="32" height="32" alt="Termux" title="Termux" /> <img src="https://img.shields.io/badge/CMD-333333?style=flat-square" width="32" height="32" alt="CMD" title="CMD" /> <img src="https://skillicons.dev/icons?i=powershell&theme=dark" width="32" height="32" alt="PowerShell 7" title="PowerShell 7" /> <img src="https://skillicons.dev/icons?i=bash&theme=dark" width="32" height="32" alt="Bash" title="Bash" /> |
-| Design & OS | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/canva/canva-original.svg" width="32" height="32" alt="Canva" title="Canva" /> <img src="https://skillicons.dev/icons?i=ubuntu&theme=dark" width="32" height="32" alt="Ubuntu" title="Ubuntu" /> <img src="https://skillicons.dev/icons?i=linux&theme=dark" width="32" height="32" alt="Linux" title="Linux" /> |
-
-</details>
-
 <a id="ket-noi"></a>
 ## Kết nối
 
-[Telegram · @hackato](https://t.me/hackatoo) · [Zalo](https://zalo.me/0399839304) · [Email](mailto:duongdvh.py@gmail.com)
+[Telegram · @hackato](https://t.me/hackatoo) · [Email](mailto:duongdvh.py@gmail.com)
 <!-- README:vi:end -->
 
 <!-- README:en:start -->
@@ -167,11 +135,11 @@ flowchart LR
 
 ## AI can help; the decisions remain yours
 
-| How it's used | What AI does | What you do |
-|---|---|---|
-| **Chatbot** | Answers questions, explains concepts, and suggests options. | Check information and choose what fits. |
-| **Agent + tools** | Plans and acts through tools within the permissions it receives. | Set boundaries, monitor activity, and review important steps. |
-| **Tools + automation** | Retrieves specific information and automates repeatable workflows. | Check sources and results, then decide what happens next. |
+| How it's used | What AI does | What you do | Examples |
+|---|---|---|---|
+| **Chatbot** | Answers questions, explains concepts, and suggests options. | Check information and choose what fits. | <img src="https://registry.npmmirror.com/@lobehub/icons-static-svg/latest/files/icons/openai.svg" width="24" height="24" alt="ChatGPT" title="ChatGPT" /> <img src="https://registry.npmmirror.com/@lobehub/icons-static-svg/latest/files/icons/claude-color.svg" width="24" height="24" alt="Claude" title="Claude" /> <img src="https://registry.npmmirror.com/@lobehub/icons-static-svg/latest/files/icons/gemini-color.svg" width="24" height="24" alt="Gemini" title="Gemini" /> |
+| **Agent + tools** | Plans and acts through tools within the permissions it receives. | Set boundaries, monitor activity, and review important steps. | <img src="https://registry.npmmirror.com/@lobehub/icons-static-svg/latest/files/icons/openai.svg" width="24" height="24" alt="Codex" title="Codex" /> <img src="https://registry.npmmirror.com/@lobehub/icons-static-svg/latest/files/icons/claudecode-color.svg" width="24" height="24" alt="Claude Code" title="Claude Code" /> |
+| **Tools + automation** | Retrieves specific information and automates repeatable workflows. | Check sources and results, then decide what happens next. | <img src="https://registry.npmmirror.com/@lobehub/icons-static-svg/latest/files/icons/copilot-color.svg" width="24" height="24" alt="Microsoft Copilot" title="Microsoft Copilot" /> <img src="https://registry.npmmirror.com/@lobehub/icons-static-svg/latest/files/icons/gemini-color.svg" width="24" height="24" alt="Gemini" title="Gemini" /> |
 
 > **AI can be wrong.** Tools can ground answers in specific data and perform concrete actions, but the results still need to be checked.
 
@@ -203,40 +171,8 @@ These are directions to explore together, **not released products**.
 | **AI tools for everyday work** | Pick a repetitive task and find a simpler way to handle it. |
 | **Practical AI skills sharing** | Create clear, hands-on guides for people getting started. |
 
-## Skills & tools
-
-<details open>
-<summary><strong>AI tools · Chatbot & Agent</strong></summary>
-
-| Category | Tools |
-|---|---|
-| Chatbot | <img src="https://registry.npmmirror.com/@lobehub/icons-static-svg/latest/files/icons/openai.svg" width="32" height="32" alt="ChatGPT" title="ChatGPT" /> <img src="https://registry.npmmirror.com/@lobehub/icons-static-svg/latest/files/icons/claude-color.svg" width="32" height="32" alt="Claude" title="Claude" /> <img src="https://registry.npmmirror.com/@lobehub/icons-static-svg/latest/files/icons/gemini-color.svg" width="32" height="32" alt="Gemini" title="Gemini" /> <img src="https://registry.npmmirror.com/@lobehub/icons-static-svg/latest/files/icons/copilot-color.svg" width="32" height="32" alt="Microsoft Copilot" title="Microsoft Copilot" /> <img src="https://registry.npmmirror.com/@lobehub/icons-static-svg/latest/files/icons/perplexity-color.svg" width="32" height="32" alt="Perplexity" title="Perplexity" /> <img src="https://registry.npmmirror.com/@lobehub/icons-static-svg/latest/files/icons/deepseek-color.svg" width="32" height="32" alt="DeepSeek" title="DeepSeek" /> <img src="https://registry.npmmirror.com/@lobehub/icons-static-svg/latest/files/icons/grok.svg" width="32" height="32" alt="Grok" title="Grok" /> |
-| Coding agents | <img src="https://registry.npmmirror.com/@lobehub/icons-static-svg/latest/files/icons/openai.svg" width="32" height="32" alt="Codex" title="Codex" /> <img src="https://registry.npmmirror.com/@lobehub/icons-static-svg/latest/files/icons/claudecode-color.svg" width="32" height="32" alt="Claude Code" title="Claude Code" /> <img src="https://cdn.simpleicons.org/githubcopilot/8B949E" width="32" height="32" alt="GitHub Copilot" title="GitHub Copilot" /> <img src="https://registry.npmmirror.com/@lobehub/icons-static-svg/latest/files/icons/cursor.svg" width="32" height="32" alt="Cursor" title="Cursor" /> <img src="https://registry.npmmirror.com/@lobehub/icons-static-svg/latest/files/icons/gemini-color.svg" width="32" height="32" alt="Gemini CLI" title="Gemini CLI" /> <img src="https://img.shields.io/badge/OC-555555?style=flat-square" width="32" height="32" alt="OpenCode" title="OpenCode" /> <img src="https://registry.npmmirror.com/@lobehub/icons-static-svg/latest/files/icons/antigravity-color.svg" width="32" height="32" alt="Google Antigravity" title="Google Antigravity" /> |
-
-</details>
-
-<details>
-<summary><strong>Full-stack · Frontend · Backend</strong></summary>
-
-| Category | Technologies |
-|---|---|
-| Frontend | <img src="https://skillicons.dev/icons?i=html&theme=dark" width="32" height="32" alt="HTML5" title="HTML5" /> <img src="https://skillicons.dev/icons?i=css&theme=dark" width="32" height="32" alt="CSS3" title="CSS3" /> <img src="https://skillicons.dev/icons?i=js&theme=dark" width="32" height="32" alt="JavaScript" title="JavaScript" /> <img src="https://skillicons.dev/icons?i=ts&theme=dark" width="32" height="32" alt="TypeScript" title="TypeScript" /> <img src="https://skillicons.dev/icons?i=react&theme=dark" width="32" height="32" alt="React" title="React" /> <img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="32" height="32" alt="Next.js" title="Next.js" /> <img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="32" height="32" alt="Tailwind CSS" title="Tailwind CSS" /> |
-| Backend & Database | <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="32" height="32" alt="Node.js" title="Node.js" /> <img src="https://skillicons.dev/icons?i=express&theme=dark" width="32" height="32" alt="Express" title="Express" /> <img src="https://skillicons.dev/icons?i=py&theme=dark" width="32" height="32" alt="Python" title="Python" /> <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="32" height="32" alt="FastAPI" title="FastAPI" /> <img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="32" height="32" alt="PostgreSQL" title="PostgreSQL" /> <img src="https://skillicons.dev/icons?i=supabase&theme=dark" width="32" height="32" alt="Supabase" title="Supabase" /> <img src="https://skillicons.dev/icons?i=cs&theme=dark" width="32" height="32" alt="C#" title="C#" /> <img src="https://skillicons.dev/icons?i=cpp&theme=dark" width="32" height="32" alt="C++" title="C++" /> |
-
-</details>
-
-<details>
-<summary><strong>Development · Terminal · Design</strong></summary>
-
-| Category | Tools |
-|---|---|
-| Dev & Terminal | <img src="https://skillicons.dev/icons?i=git&theme=dark" width="32" height="32" alt="Git" title="Git" /> <img src="https://skillicons.dev/icons?i=github&theme=dark" width="32" height="32" alt="GitHub" title="GitHub" /> <img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="32" height="32" alt="VS Code" title="VS Code" /> <img src="https://img.shields.io/badge/%3E_-222222?style=flat-square" width="32" height="32" alt="Termux" title="Termux" /> <img src="https://img.shields.io/badge/CMD-333333?style=flat-square" width="32" height="32" alt="CMD" title="CMD" /> <img src="https://skillicons.dev/icons?i=powershell&theme=dark" width="32" height="32" alt="PowerShell 7" title="PowerShell 7" /> <img src="https://skillicons.dev/icons?i=bash&theme=dark" width="32" height="32" alt="Bash" title="Bash" /> |
-| Design & OS | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/canva/canva-original.svg" width="32" height="32" alt="Canva" title="Canva" /> <img src="https://skillicons.dev/icons?i=ubuntu&theme=dark" width="32" height="32" alt="Ubuntu" title="Ubuntu" /> <img src="https://skillicons.dev/icons?i=linux&theme=dark" width="32" height="32" alt="Linux" title="Linux" /> |
-
-</details>
-
 <a id="connect"></a>
 ## Connect
 
-[Telegram · @hackato](https://t.me/hackatoo) · [Zalo](https://zalo.me/0399839304) · [Email](mailto:duongdvh.py@gmail.com)
+[Telegram · @hackato](https://t.me/hackatoo) · [Email](mailto:duongdvh.py@gmail.com)
 <!-- README:en:end -->
