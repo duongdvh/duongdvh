@@ -72,7 +72,7 @@ Mình là **sinh viên IT tại UTH**. Mình quan tâm đến cách công nghệ
 | Tên dự án | Mục tiêu hướng đến |
 |---|---|
 | **[SkillLoop](https://github.com/duongdvh/SkillLoop)** · _Đang phát triển_ | Giúp mọi người học kỹ năng qua mục tiêu nhỏ, lộ trình thực hành, AI Coach và cộng đồng; hướng tới lưu tiến độ khi cấu hình Supabase. |
-| **[Gọn](https://github.com/duongdvh/Gon)** · _Đã có bản dùng thử · tiếp tục mở rộng_ | Gom tiện ích số và công cụ Idea → AI vào một website dễ dùng, ưu tiên riêng tư và xử lý tệp ngay trên thiết bị. [Mở website](https://duongdvh.github.io/Gon/). |
+| **[Gọn](https://github.com/duongdvh/Gon)** · _Đã phát hành bản web · đang mở rộng_ | Gom tiện ích số và công cụ Idea → AI vào một website dễ dùng, ưu tiên riêng tư và xử lý tệp ngay trên thiết bị. [Mở website](https://duongdvh.github.io/Gon/). |
 
 ## 🧭 Kế hoạch mở · tìm người đồng hành
 
