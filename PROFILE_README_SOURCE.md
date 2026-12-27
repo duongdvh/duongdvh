@@ -109,7 +109,7 @@ flowchart LR
     C --> D["04 · Hoàn thiện<br/>Chia sẻ · cải tiến"]
 ```
 
-## Dự án đang phát triển
+## Dự án đang được phát triển
 
 | Dự án | Mục Tiêu |
 |---|---|
