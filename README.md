@@ -6,7 +6,6 @@
 
 # Xin chào, mình là Đào Văn Hải Dương
 
-### Freelancer | All things IT & AI
 
 <p>
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=20&pause=1000&color=93B8FF&center=true&vCenter=true&width=820&lines=Bi%E1%BA%BFn+%C3%BD+t%C6%B0%E1%BB%9Fng+th%C3%A0nh+gi%C3%A1+tr%E1%BB%8B;T%E1%BA%A1o+video%2C+website+v%C3%A0+n%E1%BB%99i+dung+s%E1%BB%91;Gi%E1%BA%A3i+quy%E1%BA%BFt+v%E1%BA%A5n+%C4%91%E1%BB%81+c%C3%B9ng+AI;Th%E1%BB%AD+nghi%E1%BB%87m%2C+x%C3%A2y+d%E1%BB%B1ng%2C+ho%C3%A0n+thi%E1%BB%87n" alt="Biến ý tưởng thành giá trị · Tạo video và website · Giải quyết vấn đề cùng AI" />
