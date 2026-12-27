@@ -7,24 +7,27 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "PROFILE_README_SOURCE.md"
-BLOCK_PATTERN = re.compile(
-    r"<!-- README:(vi|en):start -->\r?\n(.*?)\r?\n<!-- README:\\1:end -->",
-    re.DOTALL,
-)
 OUTPUTS = {"vi": ROOT / "README.md", "en": ROOT / "README.en.md"}
 
 
 def main() -> int:
     source = SOURCE.read_text(encoding="utf-8")
-    blocks = {language: body.rstrip() + "\n" for language, body in BLOCK_PATTERN.findall(source)}
+    blocks = {}
 
-    missing = set(OUTPUTS) - set(blocks)
-    if missing:
-        print(f"Missing README source block(s): {', '.join(sorted(missing))}", file=sys.stderr)
-        return 1
+    for language in OUTPUTS:
+        pattern = re.compile(
+            rf"<!-- README:{re.escape(language)}:start -->\\r?\\n(.*?)\\r?\\n"
+            rf"<!-- README:{re.escape(language)}:end -->",
+            re.DOTALL,
+        )
+        match = pattern.search(source)
+        if not match:
+            print(f"Missing README source block: {language}", file=sys.stderr)
+            return 1
+        blocks[language] = match.group(1).rstrip() + "\\n"
 
     for language, destination in OUTPUTS.items():
-        destination.write_text(blocks[language], encoding="utf-8", newline="\n")
+        destination.write_text(blocks[language], encoding="utf-8", newline="\\n")
         print(f"Updated {destination.relative_to(ROOT)}")
 
     return 0
