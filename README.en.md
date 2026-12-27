@@ -12,7 +12,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=20&pause=1000&color=93B8FF&center=true&vCenter=true&width=820&lines=Turning+ideas+into+value;Creating+videos%2C+websites+and+digital+content;Solving+problems+with+AI;Experimenting%2C+building%2C+refining" alt="Turning ideas into value with AI" />
 </p>
 
-[EXPLORE PROJECTS](https://github.com/duongdvh?tab=repositories) · [LET'S COLLABORATE](https://t.me/hackatoo) · [PROFILE WEBSITE](https://duongdvh.github.io/Profile/)
+[EXPLORE PROJECTS](https://github.com/duongdvh?tab=repositories) · [CONNECT](#connect)
 
 *Have an idea? I work with AI to turn it into a video, website, digital content, or a useful solution.*
 
@@ -35,10 +35,10 @@
 ```mermaid
 flowchart LR
     I["An idea"] --> A["Work with AI<br/>explore · try · create"]
-    A --> V["Videos & content"]
-    A --> W["Websites & products"]
-    A --> S["Problem solving"]
-    A --> K["AI skills sharing"]
+    A --> V["Video"]
+    A --> W["Web"]
+    A --> S["Solutions"]
+    A --> K["AI guides"]
     V --> R["Useful outcomes"]
     W --> R
     S --> R
@@ -116,12 +116,11 @@ These are directions to explore together, **not released products**.
 | **AI tools for everyday work** | Pick a repetitive task and find a simpler way to handle it. |
 | **Practical AI skills sharing** | Create clear, hands-on guides for people getting started. |
 
-## Let's start with an idea
+## Let's collaborate
 
-Want to create content, build a website, or improve a task with AI? Tell me what you're aiming for and where you're stuck—we can find the first step together.
+Have an idea for AI-powered content or a task you'd like to improve? Choose a channel in the **Connect** section below and share your goal and current challenge.
 
-[Message me on Telegram](https://t.me/hackatoo) · [Browse my repositories](https://github.com/duongdvh?tab=repositories)
-
+<a id="connect"></a>
 ## Connect
 
-[Telegram · @hackatoo](https://t.me/hackatoo) · [Connect on Zalo](https://zalo.me/0399839304) · [Email](mailto:duongdvh.py@gmail.com) · [Profile website](https://duongdvh.github.io/Profile/)
+[Telegram · @hackato](https://t.me/hackatoo) · [Zalo](https://zalo.me/0399839304) · [Email](mailto:duongdvh.py@gmail.com) · [Profile website](https://duongdvh.github.io/Profile/)

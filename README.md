@@ -12,7 +12,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=20&pause=1000&color=93B8FF&center=true&vCenter=true&width=820&lines=Bi%E1%BA%BFn+%C3%BD+t%C6%B0%E1%BB%9Fng+th%C3%A0nh+gi%C3%A1+tr%E1%BB%8B;T%E1%BA%A1o+video%2C+website+v%C3%A0+n%E1%BB%99i+dung+s%E1%BB%91;Gi%E1%BA%A3i+quy%E1%BA%BFt+v%E1%BA%A5n+%C4%91%E1%BB%81+c%C3%B9ng+AI;Th%E1%BB%AD+nghi%E1%BB%87m%2C+x%C3%A2y+d%E1%BB%B1ng%2C+ho%C3%A0n+thi%E1%BB%87n" alt="Biến ý tưởng thành giá trị · Tạo video và website · Giải quyết vấn đề cùng AI" />
 </p>
 
-[XEM DỰ ÁN](https://github.com/duongdvh?tab=repositories) · [TRAO ĐỔI HỢP TÁC](https://t.me/hackatoo) · [WEBSITE PROFILE](https://duongdvh.github.io/Profile/)
+[XEM DỰ ÁN](https://github.com/duongdvh?tab=repositories) · [KẾT NỐI](#ket-noi)
 
 *Có ý tưởng? Mình cùng AI biến nó thành video, website, nội dung số hoặc giải pháp có ích.*
 
@@ -35,10 +35,10 @@
 ```mermaid
 flowchart LR
     I["Ý tưởng"] --> A["Cùng AI<br/>khám phá · thử · tạo"]
-    A --> V["Video & nội dung"]
-    A --> W["Website & sản phẩm"]
-    A --> S["Giải quyết vấn đề"]
-    A --> K["Chia sẻ kỹ năng AI"]
+    A --> V["Video"]
+    A --> W["Website"]
+    A --> S["Giải pháp"]
+    A --> K["Hướng dẫn AI"]
     V --> R["Giá trị dùng được"]
     W --> R
     S --> R
@@ -50,8 +50,8 @@ flowchart LR
 | Cách dùng | Vai trò của AI | Vai trò của bạn |
 |---|---|---|
 | **Chatbot** | Trả lời câu hỏi, giải thích và gợi ý hướng làm. | Đối chiếu thông tin và chọn điều phù hợp. |
-| **Agent + tools** | Lập kế hoạch rồi thao tác qua công cụ trong phạm vi được cấp. | Đặt giới hạn, theo dõi và duyệt các bước quan trọng. |
-| **Tools + automation** | Lấy dữ liệu từ nguồn cụ thể; tự động hóa quy trình lặp lại. | Kiểm tra nguồn/kết quả và quyết định việc cần làm tiếp. |
+| **Agent + công cụ** | Lên kế hoạch và thao tác trong phạm vi được cho phép. | Đặt giới hạn, theo dõi và duyệt các bước quan trọng. |
+| **Công cụ + tự động hóa** | Lấy dữ liệu từ nguồn cụ thể và tự động hóa việc lặp lại. | Kiểm tra nguồn, kết quả và quyết định bước tiếp theo. |
 
 AI có thể sai. Công cụ giúp câu trả lời gắn với dữ liệu và thao tác cụ thể hơn, nhưng kết quả vẫn cần được kiểm chứng.
 
@@ -118,10 +118,9 @@ flowchart LR
 
 ## Cùng bắt đầu từ một ý tưởng
 
-Bạn đang muốn tạo nội dung, xây website hay cải thiện một công việc bằng AI? Gửi mình mục tiêu và điều đang vướng — mình cùng tìm bước đầu tiên.
+Bạn muốn phát triển ý tưởng, tạo nội dung hay giải quyết một công việc bằng AI? Hãy chọn kênh phù hợp tại mục **Kết nối** bên dưới và gửi mình mục tiêu cùng điều bạn đang vướng.
 
-[Trao đổi qua Telegram](https://t.me/hackatoo) · [Xem các repository](https://github.com/duongdvh?tab=repositories)
-
+<a id="ket-noi"></a>
 ## Kết nối
 
-[Telegram · @hackatoo](https://t.me/hackatoo) · [Kết nối qua Zalo](https://zalo.me/0399839304) · [Email](mailto:duongdvh.py@gmail.com) · [Website profile](https://duongdvh.github.io/Profile/)
+[Telegram · @hackato](https://t.me/hackatoo) · [Zalo](https://zalo.me/0399839304) · [Email](mailto:duongdvh.py@gmail.com) · [Website profile](https://duongdvh.github.io/Profile/)
