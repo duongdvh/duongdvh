@@ -128,3 +128,26 @@ These are directions to explore together, **not released products**.
 ## Connect
 
 [Telegram · @hackato](https://t.me/hackatoo) · [Zalo](https://zalo.me/0399839304) · [Email](mailto:duongdvh.py@gmail.com)
+
+<details>
+<summary>Naming and commit conventions</summary>
+
+## Naming and commit conventions
+
+These notes describe the current structure and suggest a consistent approach for new changes; existing file names and history are not automatically renamed or rewritten.
+
+### Naming
+
+- `README.md` and `README.en.md` are generated from language blocks in `PROFILE_README_SOURCE.md` by `scripts/sync-profile-readmes.py`. Preserve the `README:vi:start/end` and `README:en:start/end` markers and file names; edit the source rather than only the generated outputs.
+- Prefer descriptive names for new files and folders; use lowercase kebab-case where appropriate, without overriding framework conventions or existing Python/module names. Paths are case-sensitive; update references if a rename is necessary.
+- New branch names may describe their purpose, e.g. `feat/short-description` or `fix/short-description`; keep the existing default branch.
+
+### Commits
+
+Recent history mainly uses direct English descriptions. Use a concise imperative subject for new commits, e.g. `Add image preview`, `Fix mobile layout`, `Update setup guide`; do not rewrite existing history.
+
+- Keep each commit focused; inspect `git status`, `git diff`, and `git diff --cached`, then run the checks relevant to the change.
+- Never commit secrets, real `.env` files, private data, or unnecessary generated files. Check third-party licenses and retain required notices and attribution.
+- Add a `Co-authored-by: Name <email>` trailer only for a real consenting co-author; do not rewrite shared history. On GitHub use **Commit changes…**, or stage specific files and use `git commit -m "Describe the change"`.
+
+</details>
