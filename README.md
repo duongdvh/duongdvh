@@ -1,3 +1,7 @@
+<p align="right">
+  <a href="./README.en.md"><img src="https://img.shields.io/badge/EN-Read_in_English-93B8FF?style=for-the-badge&labelColor=0b1714" alt="Read the profile in English" /></a>
+</p>
+
 <div align="center">
 
 # Xin chào, mình là Đào Văn Hải Dương
