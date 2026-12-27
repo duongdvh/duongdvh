@@ -1,154 +1,52 @@
-<p align="right">
-  <a href="./README.en.md"><img src="https://img.shields.io/badge/EN-Read_in_English-93B8FF?style=for-the-badge&labelColor=0b1714" alt="Read the profile in English" /></a>
-</p>
+[English](./README.en.md) · [Website profile](https://duongdvh.github.io/Profile/) · [Kết nối](#ket-noi)
 
-<div align="center">
+# Chào, mình là Đào Văn Hải Dương
 
-# Xin chào, mình là Đào Văn Hải Dương
+**Freelancer | All things IT & AI**
 
-### Freelancer | All things IT & AI
+Mình muốn cùng những người tò mò khám phá cách dùng AI và công cụ để biến ý tưởng thành việc hữu ích: video, website, tài liệu và giải pháp cho công việc hằng ngày. Mình ưu tiên thử bản nhỏ, kiểm chứng kết quả và chia sẻ điều đã học.
 
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=20&pause=1000&color=93B8FF&center=true&vCenter=true&width=820&lines=Bi%E1%BA%BFn+%C3%BD+t%C6%B0%E1%BB%9Fng+th%C3%A0nh+gi%C3%A1+tr%E1%BB%8B;T%E1%BA%A1o+video%2C+website+v%C3%A0+n%E1%BB%99i+dung+s%E1%BB%91;Gi%E1%BA%A3i+quy%E1%BA%BFt+v%E1%BA%A5n+%C4%91%E1%BB%81+c%C3%B9ng+AI;Th%E1%BB%AD+nghi%E1%BB%87m%2C+x%C3%A2y+d%E1%BB%B1ng%2C+ho%C3%A0n+thi%E1%BB%87n" alt="Biến ý tưởng thành giá trị · Tạo video và website · Giải quyết vấn đề cùng AI" />
-</p>
-
-[XEM DỰ ÁN](https://github.com/duongdvh?tab=repositories) · [WEBSITE PROFILE](https://duongdvh.github.io/Profile/) · [KẾT NỐI](#ket-noi)
-
-*Có ý tưởng? Mình cùng AI biến nó thành video, website, nội dung số hoặc giải pháp có ích.*
-
-</div>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=800&size=22&pause=1000&color=73F5C5&center=true&vCenter=true&width=680&lines=HAI+DUONG;HACKATO+%C2%B7+%40hackato;Freelancer+%C2%B7+AI+%C3%97+Web" alt="HAI DUONG · HACKATO · @hackato · Freelancer AI × Web" />
-</p>
-
----
-
-Tài khoản GitHub liên kết: [@hackato-duongdvh](https://github.com/hackato-duongdvh).
-
-## Thông tin nhanh
-
-| Định hướng | Công cụ đồng hành |
-|---|---|
-| Freelancer · All things IT & AI | Claude · Codex · Node.js |
-
-## Từ ý tưởng đến giá trị cùng AI
+## Mình đang làm gì?
 
 ```mermaid
 flowchart LR
-    I["Ý tưởng"] --> A["Cùng AI<br/>khám phá · thử · tạo"]
-    A --> V["Video"]
-    A --> W["Website"]
-    A --> S["Giải pháp"]
-    A --> K["Hướng dẫn AI"]
-    V --> R["Giá trị dùng được"]
-    W --> R
-    S --> R
-    K --> R
+  I["Ý tưởng"] --> A["AI + công cụ"] --> R["Kết quả"]
 ```
 
-## AI hỗ trợ, quyết định vẫn ở bạn
+Ý tưởng → thử cùng AI và công cụ → kiểm tra → tạo kết quả có thể dùng.
 
-| Cách dùng | Vai trò của AI | Vai trò của bạn |
-|---|---|---|
-| **Chatbot** | Trả lời câu hỏi, giải thích và gợi ý hướng làm. | Đối chiếu thông tin và chọn điều phù hợp. |
-| **Agent + công cụ** | Lên kế hoạch và thao tác trong phạm vi được cho phép. | Đặt giới hạn, theo dõi và duyệt các bước quan trọng. |
-| **Công cụ + tự động hóa** | Lấy dữ liệu từ nguồn cụ thể và tự động hóa việc lặp lại. | Kiểm tra nguồn, kết quả và quyết định bước tiếp theo. |
+- **Nội dung và video:** thử quy trình tạo kịch bản, chuẩn bị tài nguyên và dựng video.
+- **Web và tiện ích:** phát triển công cụ nhỏ, có hướng dẫn để người khác dùng và góp ý.
+- **Học bằng cách làm:** chia mục tiêu thành các bước, làm sản phẩm và cải thiện qua phản hồi.
 
-> **AI có thể sai.** Công cụ giúp câu trả lời gắn với dữ liệu và thao tác cụ thể hơn, nhưng kết quả vẫn cần được kiểm chứng.
+## Dự án tiêu biểu
 
-## Năng lực & công cụ
+| Dự án | Đang có gì | Thử / tìm hiểu |
+| --- | --- | --- |
+| [Creator Auto Studio](https://github.com/duongdvh/Creator-Auto-Studio) | Ứng dụng Windows local-first cho kịch bản, AI Skills, dựng video và lập lịch; hỗ trợ dùng khóa API riêng khi cấu hình. | [Bản phát hành](https://github.com/duongdvh/Creator-Auto-Studio/releases/latest) |
+| [Gọn](https://github.com/duongdvh/Gon) | Idea Lab tạo prompt và kế hoạch bằng mẫu cục bộ; có thêm công cụ PDF, ảnh và văn bản. Gọn không tự gọi AI. | [Mở website](https://duongdvh.github.io/Gon/) |
+| [SkillLoop](https://github.com/duongdvh/SkillLoop) | Ứng dụng học qua mục tiêu và dự án; AI Coach thật cần cấu hình dịch vụ. | [Xem trang giới thiệu tĩnh](https://duongdvh.github.io/SkillLoop/) |
 
-### Code & Web
+SkillLoop Pages là trang giới thiệu, **không phải bản ứng dụng đầy đủ**. Các dự án vẫn đang được cải thiện; tài liệu từng repo mô tả điều kiện chạy và giới hạn hiện có.
 
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" alt="C sharp" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C plus plus" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</p>
-
-### AI tools
-
-<p>
-  <img src="https://img.shields.io/badge/Codex-111111?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI Codex" />
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
-</p>
-
-### Kỹ năng & quy trình làm việc
-
-<p align="center">
-  <img src="https://img.shields.io/badge/01-Prompting-5578E8?style=for-the-badge" alt="Prompting" />
-  <img src="https://img.shields.io/badge/02-AI_%2B_Tools-7657D5?style=for-the-badge" alt="Dùng AI và công cụ" />
-  <img src="https://img.shields.io/badge/03-Ph%C3%A1t_tri%E1%BB%83n_web-258DAB?style=for-the-badge" alt="Phát triển web" />
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/04-T%E1%BA%A1o_n%E1%BB%99i_dung-C2763C?style=for-the-badge" alt="Tạo nội dung" />
-  <img src="https://img.shields.io/badge/05-Chia_nh%E1%BB%8F_v%E1%BA%A5n_%C4%91%E1%BB%81-3B927A?style=for-the-badge" alt="Chia nhỏ vấn đề" />
-  <img src="https://img.shields.io/badge/06-T%E1%BB%B1_%C4%91%E1%BB%99ng_h%C3%B3a-3977A5?style=for-the-badge" alt="Tự động hóa việc lặp lại" />
-</p>
-
-## Cách mình tiếp cận
+## Cách mình làm
 
 ```mermaid
 flowchart LR
-    A["01 · Hiểu đúng<br/>Mục tiêu · người dùng"] --> B["02 · Thử cùng AI<br/>Ý tưởng · bản đầu"]
-    B --> C["03 · Kiểm tra<br/>Phản hồi · chất lượng"]
-    C --> D["04 · Hoàn thiện<br/>Chia sẻ · cải tiến"]
+  A["Hiểu"] --> B["Thử"] --> C["Kiểm tra"] --> D["Cải thiện"]
 ```
 
-## Dự án đang được phát triển
+Hiểu vấn đề → thử cùng AI → kiểm tra với người dùng → cải thiện. AI có thể sai; con người vẫn quyết định và chịu trách nhiệm.
 
-| Dự án | Mục Tiêu |
-|---|---|
-| [**SkillLoop**](https://github.com/duongdvh/SkillLoop) · Đang phát triển | Học kỹ năng qua mục tiêu nhỏ, lộ trình thực hành và AI Coach. |
-| [**Gọn**](https://github.com/duongdvh/Gon) · Đang mở rộng | Tiện ích số gọn nhẹ, ưu tiên riêng tư và xử lý ngay trên thiết bị. [Mở website](https://duongdvh.github.io/Gon/). |
-| [**Creator Auto Studio**](https://github.com/duongdvh/Creator-Auto-Studio) | Ứng dụng tạo video ngắn, quản lý AI Skills và lập lịch nội dung. |
-| [**Đếm Ngày Yêu**](https://github.com/duongdvh/DemNgayYeu) | Nhật ký cặp đôi với bộ đếm ngày, kỷ niệm và hoạt động chung. [Mở website](https://duongdvh.github.io/DemNgayYeu/). |
+## Tìm người cùng hướng
 
-## Ý tưởng mở · tìm người đồng hành
+Mình muốn kết nối với người thích **dùng AI để làm việc thực tế**: người làm nội dung/video, thiết kế, lập trình, kiểm thử, viết tài liệu hoặc người mới muốn cùng học. Không cần cùng một vai trò; điều quan trọng là sẵn sàng thử, đưa phản hồi cụ thể và tôn trọng giới hạn của công cụ.
 
-Đây là các hướng cùng thử nghiệm, **chưa phải sản phẩm đã phát hành**.
-
-| Hướng | Bước có thể cùng làm |
-|---|---|
-| **Video & nội dung cùng AI** | Thử quy trình từ câu chuyện đến nội dung hoàn chỉnh. |
-| **Tiện ích AI cho công việc** | Chọn một việc lặp lại và cùng tìm cách làm gọn hơn. |
-| **Chia sẻ kỹ năng AI** | Tạo hướng dẫn thực hành dễ hiểu cho người mới. |
-
-## Cùng bắt đầu từ một ý tưởng
-
-**Bạn muốn phát triển ý tưởng, tạo nội dung hay giải quyết một công việc bằng AI?** Hãy chọn kênh phù hợp tại mục **Kết nối** bên dưới và gửi mình mục tiêu cùng điều bạn đang vướng.
+**Cách tham gia:** chọn một repo, đọc README và mở Issue nêu điều bạn muốn thử hoặc lỗi bạn gặp; nếu muốn đóng góp mã, đề xuất thay đổi qua pull request. Cũng có thể gửi mình một ý tưởng, mục tiêu và kỹ năng hoặc thời gian bạn muốn đóng góp.
 
 <a id="ket-noi"></a>
 ## Kết nối
 
 [Telegram · @hackato](https://t.me/hackatoo) · [Zalo](https://zalo.me/0399839304) · [Email](mailto:duongdvh.py@gmail.com)
 
-<details>
-<summary>Quy tắc đặt tên và commit</summary>
-
-## Quy tắc đặt tên và commit
-
-Những điểm bên dưới ghi nhận cấu trúc hiện có và đề xuất cách thống nhất cho thay đổi mới; không yêu cầu đổi tên tệp hoặc sửa commit cũ.
-
-### Đặt tên
-
-- `README.md` và `README.en.md` được tạo từ hai khối ngôn ngữ trong `PROFILE_README_SOURCE.md` bằng `scripts/sync-profile-readmes.py`. Giữ nguyên các marker `README:vi:start/end`, `README:en:start/end` và tên file; chỉnh nguồn thay vì chỉ sửa đầu ra.
-- Với tệp/thư mục mới, ưu tiên tên mô tả rõ, chữ thường và gạch ngang khi phù hợp với loại dự án; không áp dụng máy móc cho tên framework, file Python hoặc những tên đã có. Đường dẫn phân biệt chữ hoa/thường; khi đổi tên cần sửa mọi tham chiếu.
-- Nhánh mới có thể đặt theo mục đích như `feat/mo-ta-ngan` hoặc `fix/mo-ta-ngan`; giữ nguyên nhánh mặc định hiện tại.
-
-### Commit
-
-Lịch sử gần đây chủ yếu dùng thông điệp mô tả trực tiếp bằng tiếng Anh. Với commit mới, dùng câu ngắn bắt đầu bằng động từ, ví dụ `Add image preview`, `Fix mobile layout`, `Update setup guide`. Một số commit cũ có thể khác; không viết lại lịch sử.
-
-- Chỉ đưa một nhóm thay đổi liên quan vào mỗi commit; kiểm tra `git status`, `git diff`, phần đã chọn bằng `git diff --cached` và chạy kiểm tra phù hợp trước khi commit.
-- Không commit mật khẩu, token, `.env` thật, dữ liệu riêng tư hoặc file sinh không cần thiết. Khi dùng mã/tài nguyên bên ngoài, kiểm tra giấy phép, giữ thông báo bản quyền và ghi nguồn theo yêu cầu.
-- Nếu có đồng tác giả thật sự, chỉ thêm `Co-authored-by: Tên <email>` khi thông tin chính xác và được đồng ý; không sửa tác giả hay viết lại lịch sử đã chia sẻ.
-- Trên GitHub dùng **Commit changes…**; trên máy có thể chọn tệp bằng `git add <đường-dẫn>`, xem `git diff --cached`, rồi dùng `git commit -m "Mô tả thay đổi"`. Đẩy lên nhánh đã chọn và tạo pull request khi cần xem lại.
-
-</details>
+GitHub: [@duongdvh](https://github.com/duongdvh) · tài khoản liên kết [@hackato-duongdvh](https://github.com/hackato-duongdvh).
