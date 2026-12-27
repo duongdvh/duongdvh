@@ -8,61 +8,129 @@ Chỉnh nội dung trong đúng khối ngôn ngữ bên dưới, sau đó commit
 - `README.md` và `README.en.md` là file được tạo tự động; thay đổi trực tiếp ở đó sẽ bị ghi đè khi nguồn chạy.
 
 <!-- README:vi:start -->
-[English](./README.en.md) · [Website profile](https://duongdvh.github.io/Profile/) · [Kết nối](#kết-nối)
+<p align="right">
+  <a href="./README.en.md"><img src="https://img.shields.io/badge/EN-Read_in_English-93B8FF?style=for-the-badge&labelColor=0b1714" alt="Read the profile in English" /></a>
+</p>
 
-# Chào, mình là Đào Văn Hải Dương
+<div align="center">
 
-**Freelancer | All things IT & AI**
+# Xin chào, mình là Đào Văn Hải Dương
 
-Mình muốn cùng những người tò mò khám phá cách dùng AI và công cụ để biến ý tưởng thành việc hữu ích: video, website, tài liệu và giải pháp cho công việc hằng ngày. Mình ưu tiên thử bản nhỏ, kiểm chứng kết quả và chia sẻ điều đã học.
+### Freelancer | All things IT & AI
 
-## Mình đang làm gì?
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=20&pause=1000&color=93B8FF&center=true&vCenter=true&width=820&lines=Bi%E1%BA%BFn+%C3%BD+t%C6%B0%E1%BB%9Fng+th%C3%A0nh+gi%C3%A1+tr%E1%BB%8B;T%E1%BA%A1o+video%2C+website+v%C3%A0+n%E1%BB%99i+dung+s%E1%BB%91;Gi%E1%BA%A3i+quy%E1%BA%BFt+v%E1%BA%A5n+%C4%91%E1%BB%81+c%C3%B9ng+AI;Th%E1%BB%AD+nghi%E1%BB%87m%2C+x%C3%A2y+d%E1%BB%B1ng%2C+ho%C3%A0n+thi%E1%BB%87n" alt="Biến ý tưởng thành giá trị · Tạo video và website · Giải quyết vấn đề cùng AI" />
+</p>
 
-```mermaid
-flowchart LR
-  I["Ý tưởng"] --> A["AI + công cụ"] --> R["Kết quả"]
-```
+[XEM DỰ ÁN](https://github.com/duongdvh?tab=repositories) · [WEBSITE PROFILE](https://duongdvh.github.io/Profile/) · [KẾT NỐI](#ket-noi)
 
-Ý tưởng → thử cùng AI và công cụ → kiểm tra → tạo kết quả có thể dùng.
+*Có ý tưởng? Mình cùng AI biến nó thành video, website, nội dung số hoặc giải pháp có ích.*
 
-- **Nội dung và video:** thử quy trình tạo kịch bản, chuẩn bị tài nguyên và dựng video.
-- **Web và tiện ích:** phát triển công cụ nhỏ, có hướng dẫn để người khác dùng và góp ý.
-- **Học bằng cách làm:** chia mục tiêu thành các bước, làm sản phẩm và cải thiện qua phản hồi.
+</div>
 
-## Dự án tiêu biểu
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=800&size=22&pause=1000&color=73F5C5&center=true&vCenter=true&width=680&lines=HAI+DUONG;HACKATO+%C2%B7+%40hackato;Freelancer+%C2%B7+AI+%C3%97+Web" alt="HAI DUONG · HACKATO · @hackato · Freelancer AI × Web" />
+</p>
 
-| Dự án | Đang có gì | Thử / tìm hiểu |
-| --- | --- | --- |
-| [Creator Auto Studio](https://github.com/duongdvh/Creator-Auto-Studio) | Ứng dụng Windows local-first cho kịch bản, AI Skills, dựng video và lập lịch; hỗ trợ dùng khóa API riêng khi cấu hình. | [Bản phát hành](https://github.com/duongdvh/Creator-Auto-Studio/releases/latest) |
-| [Gọn](https://github.com/duongdvh/Gon) | Idea Lab tạo prompt và kế hoạch bằng mẫu cục bộ; có thêm công cụ PDF, ảnh và văn bản. Gọn không tự gọi AI. | [Mở website](https://duongdvh.github.io/Gon/) |
-| [SkillLoop](https://github.com/duongdvh/SkillLoop) | Ứng dụng học qua mục tiêu và dự án; AI Coach thật cần cấu hình dịch vụ. | [Xem trang giới thiệu tĩnh](https://duongdvh.github.io/SkillLoop/) |
+---
 
-SkillLoop Pages là trang giới thiệu, **không phải bản ứng dụng đầy đủ**. Các dự án vẫn đang được cải thiện; tài liệu từng repo mô tả điều kiện chạy và giới hạn hiện có.
-
-## Cách mình làm
+## Từ ý tưởng đến giá trị cùng AI
 
 ```mermaid
 flowchart LR
-  A["Hiểu"] --> B["Thử"] --> C["Kiểm tra"] --> D["Cải thiện"]
+    I["Ý tưởng"] --> A["Cùng AI<br/>khám phá · thử · tạo"]
+    A --> V["Video"]
+    A --> W["Website"]
+    A --> S["Giải pháp"]
+    A --> K["Hướng dẫn AI"]
+    V --> R["Giá trị dùng được"]
+    W --> R
+    S --> R
+    K --> R
 ```
 
-Hiểu vấn đề → thử cùng AI → kiểm tra với người dùng → cải thiện. AI có thể sai; con người vẫn quyết định và chịu trách nhiệm.
+## AI hỗ trợ, quyết định vẫn ở bạn
 
+| Cách dùng | Vai trò của AI | Vai trò của bạn |
+|---|---|---|
+| **Chatbot** | Trả lời câu hỏi, giải thích và gợi ý hướng làm. | Đối chiếu thông tin và chọn điều phù hợp. |
+| **Agent + công cụ** | Lên kế hoạch và thao tác trong phạm vi được cho phép. | Đặt giới hạn, theo dõi và duyệt các bước quan trọng. |
+| **Công cụ + tự động hóa** | Lấy dữ liệu từ nguồn cụ thể và tự động hóa việc lặp lại. | Kiểm tra nguồn, kết quả và quyết định bước tiếp theo. |
+
+> **AI có thể sai.** Công cụ giúp câu trả lời gắn với dữ liệu và thao tác cụ thể hơn, nhưng kết quả vẫn cần được kiểm chứng.
+
+## Năng lực & công cụ
+
+### Code & Web
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" alt="C sharp" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C plus plus" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</p>
+
+### AI tools
+
+<p>
+  <img src="https://img.shields.io/badge/Codex-111111?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI Codex" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
+</p>
+
+### Kỹ năng & quy trình làm việc
+
+<p align="center">
+  <img src="https://img.shields.io/badge/01-Prompting-5578E8?style=for-the-badge" alt="Prompting" />
+  <img src="https://img.shields.io/badge/02-AI_%2B_Tools-7657D5?style=for-the-badge" alt="Dùng AI và công cụ" />
+  <img src="https://img.shields.io/badge/03-Ph%C3%A1t_tri%E1%BB%83n_web-258DAB?style=for-the-badge" alt="Phát triển web" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/04-T%E1%BA%A1o_n%E1%BB%99i_dung-C2763C?style=for-the-badge" alt="Tạo nội dung" />
+  <img src="https://img.shields.io/badge/05-Chia_nh%E1%BB%8F_v%E1%BA%A5n_%C4%91%E1%BB%81-3B927A?style=for-the-badge" alt="Chia nhỏ vấn đề" />
+  <img src="https://img.shields.io/badge/06-T%E1%BB%B1_%C4%91%E1%BB%99ng_h%C3%B3a-3977A5?style=for-the-badge" alt="Tự động hóa việc lặp lại" />
+</p>
+
+## Cách mình tiếp cận
+
+```mermaid
+flowchart LR
+    A["01 · Hiểu đúng<br/>Mục tiêu · người dùng"] --> B["02 · Thử cùng AI<br/>Ý tưởng · bản đầu"]
+    B --> C["03 · Kiểm tra<br/>Phản hồi · chất lượng"]
+    C --> D["04 · Hoàn thiện<br/>Chia sẻ · cải tiến"]
+```
+
+## Dự án đang được phát triển
+
+| Dự án | Mục Tiêu |
+|---|---|
+| [**SkillLoop**](https://github.com/duongdvh/SkillLoop) · Đang phát triển | Học kỹ năng qua mục tiêu nhỏ, lộ trình thực hành và AI Coach. |
+| [**Gọn**](https://github.com/duongdvh/Gon) · Đang mở rộng | Tiện ích số gọn nhẹ, ưu tiên riêng tư và xử lý ngay trên thiết bị. [Mở website](https://duongdvh.github.io/Gon/). |
+| [**Creator Auto Studio**](https://github.com/duongdvh/Creator-Auto-Studio) | Ứng dụng tạo video ngắn, quản lý AI Skills và lập lịch nội dung. |
+| [**Đếm Ngày Yêu**](https://github.com/duongdvh/DemNgayYeu) | Nhật ký cặp đôi với bộ đếm ngày, kỷ niệm và hoạt động chung. [Mở website](https://duongdvh.github.io/DemNgayYeu/). |
+
+## Ý tưởng mở · tìm người đồng hành
+
+Đây là các hướng cùng thử nghiệm, **chưa phải sản phẩm đã phát hành**.
+
+| Hướng | Bước có thể cùng làm |
+|---|---|
+| **Video & nội dung cùng AI** | Thử quy trình từ câu chuyện đến nội dung hoàn chỉnh. |
+| **Tiện ích AI cho công việc** | Chọn một việc lặp lại và cùng tìm cách làm gọn hơn. |
+| **Chia sẻ kỹ năng AI** | Tạo hướng dẫn thực hành dễ hiểu cho người mới. |
 
 ## Cùng bắt đầu từ một ý tưởng
 
 ```mermaid
 flowchart LR
-  I["Ý tưởng"] --> G["Chia sẻ mục tiêu"] --> T["Cùng AI thử nghiệm"] --> K["Kiểm chứng"] --> R["Cùng hoàn thiện"]
+    A["Ý tưởng"] --> B["Chia sẻ mục tiêu"]
+    B --> C["Cùng AI thử nghiệm"]
+    C --> D["Kiểm chứng"]
+    D --> E["Cùng hoàn thiện"]
 ```
-
-Có ý tưởng muốn thử? [Mở Issue](https://github.com/duongdvh/duongdvh/issues) hoặc liên hệ bên dưới để cùng bắt đầu.
-
-## Tìm người cùng hướng
-
-Mình muốn kết nối với người thích **dùng AI để làm việc thực tế**: người làm nội dung/video, thiết kế, lập trình, kiểm thử, viết tài liệu hoặc người mới muốn cùng học. Không cần cùng một vai trò; điều quan trọng là sẵn sàng thử, đưa phản hồi cụ thể và tôn trọng giới hạn của công cụ.
-
-**Cách tham gia:** chọn một repo, đọc README và mở Issue nêu điều bạn muốn thử hoặc lỗi bạn gặp; nếu muốn đóng góp mã, đề xuất thay đổi qua pull request. Cũng có thể gửi mình một ý tưởng, mục tiêu và kỹ năng hoặc thời gian bạn muốn đóng góp.
 
 <a id="ket-noi"></a>
 ## Kết nối
@@ -71,61 +139,129 @@ Mình muốn kết nối với người thích **dùng AI để làm việc th�
 <!-- README:vi:end -->
 
 <!-- README:en:start -->
-[Tiếng Việt](./README.md) · [Profile website](https://duongdvh.github.io/Profile/) · [Connect](#connect)
+<p align="right">
+  <a href="./README.md"><img src="https://img.shields.io/badge/VN-Xem_ti%E1%BA%BFng_Vi%E1%BB%87t-73F5C5?style=for-the-badge&labelColor=0b1714" alt="Xem phiên bản tiếng Việt" /></a>
+</p>
+
+<div align="center">
 
 # Hi, I'm Hai Duong
 
-**Freelancer | All things IT & AI**
+### Freelancer | All things IT & AI
 
-I'm looking for curious people who want to use AI and tools to turn ideas into useful work: videos, websites, practical guides, and everyday solutions. I prefer starting small, checking the results, and sharing what we learn.
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=20&pause=1000&color=93B8FF&center=true&vCenter=true&width=820&lines=Turning+ideas+into+value;Creating+videos%2C+websites+and+digital+content;Solving+problems+with+AI;Experimenting%2C+building%2C+refining" alt="Turning ideas into value with AI" />
+</p>
 
-## What I'm working on
+[EXPLORE PROJECTS](https://github.com/duongdvh?tab=repositories) · [PROFILE WEBSITE](https://duongdvh.github.io/Profile/) · [CONNECT](#connect)
 
-```mermaid
-flowchart LR
-  I["Idea"] --> A["AI + tools"] --> R["Outcome"]
-```
+*Have an idea? I work with AI to turn it into a video, website, digital content, or a useful solution.*
 
-Idea → experiment with AI and tools → review → make something useful.
+</div>
 
-- **Content and video:** explore scripting, asset preparation, and production workflows.
-- **Web and utilities:** build small tools with documentation others can try and improve.
-- **Learning by doing:** break goals into steps, make a project, and improve through feedback.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=800&size=22&pause=1000&color=73F5C5&center=true&vCenter=true&width=680&lines=HAI+DUONG;HACKATO+%C2%B7+%40hackato;Freelancer+%C2%B7+AI+%C3%97+Web" alt="HAI DUONG · HACKATO · @hackato · Freelancer AI × Web" />
+</p>
 
-## Selected projects
+---
 
-| Project | What is available | Try / learn more |
-| --- | --- | --- |
-| [Creator Auto Studio](https://github.com/duongdvh/Creator-Auto-Studio) | Local-first Windows app for scripts, AI Skills, video rendering and scheduling; optional bring-your-own API credentials. | [Releases](https://github.com/duongdvh/Creator-Auto-Studio/releases/latest) |
-| [Gọn](https://github.com/duongdvh/Gon) | Idea Lab assembles prompts and plans locally, alongside PDF, image and text utilities. It does not call an AI model itself. | [Open the website](https://duongdvh.github.io/Gon/) |
-| [SkillLoop](https://github.com/duongdvh/SkillLoop) | Learning app built around goals and projects; live AI Coach requires configured services. | [Open the static project preview](https://duongdvh.github.io/SkillLoop/) |
-
-SkillLoop Pages is a project introduction, **not the complete application**. These projects are evolving; each README explains setup requirements and current limitations.
-
-## How I work
+## From idea to value with AI
 
 ```mermaid
 flowchart LR
-  A["Understand"] --> B["Try"] --> C["Review"] --> D["Improve"]
+    I["An idea"] --> A["Work with AI<br/>explore · try · create"]
+    A --> V["Video"]
+    A --> W["Web"]
+    A --> S["Solutions"]
+    A --> K["AI guides"]
+    V --> R["Useful outcomes"]
+    W --> R
+    S --> R
+    K --> R
 ```
 
-Understand the problem → experiment with AI → check with people → improve. AI can be wrong; people retain responsibility for decisions.
+## AI can help; the decisions remain yours
 
+| How it's used | What AI does | What you do |
+|---|---|---|
+| **Chatbot** | Answers questions, explains concepts, and suggests options. | Check information and choose what fits. |
+| **Agent + tools** | Plans and acts through tools within the permissions it receives. | Set boundaries, monitor activity, and review important steps. |
+| **Tools + automation** | Retrieves specific information and automates repeatable workflows. | Check sources and results, then decide what happens next. |
 
-## Start with an idea
+> **AI can be wrong.** Tools can ground answers in specific data and perform concrete actions, but the results still need to be checked.
+
+## Skills & tools
+
+### Code & web
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" alt="C sharp" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C plus plus" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+</p>
+
+### AI tools
+
+<p>
+  <img src="https://img.shields.io/badge/Codex-111111?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI Codex" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
+</p>
+
+### Skills & workflow
+
+<p align="center">
+  <img src="https://img.shields.io/badge/01-Prompting-5578E8?style=for-the-badge" alt="Prompting" />
+  <img src="https://img.shields.io/badge/02-AI_%2B_Tools-7657D5?style=for-the-badge" alt="AI and tools" />
+  <img src="https://img.shields.io/badge/03-Web_development-258DAB?style=for-the-badge" alt="Web development" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/04-Content_creation-C2763C?style=for-the-badge" alt="Content creation" />
+  <img src="https://img.shields.io/badge/05-Problem_decomposition-3B927A?style=for-the-badge" alt="Problem decomposition" />
+  <img src="https://img.shields.io/badge/06-Task_automation-3977A5?style=for-the-badge" alt="Task automation" />
+</p>
+
+## How I approach a project
 
 ```mermaid
 flowchart LR
-  I["Idea"] --> G["Share the goal"] --> T["Experiment with AI"] --> K["Validate"] --> R["Improve together"]
+    A["01 · Understand<br/>Goal · people"] --> B["02 · Try with AI<br/>Idea · first draft"]
+    B --> C["03 · Review<br/>Feedback · quality"]
+    C --> D["04 · Refine<br/>Share · improve"]
 ```
 
-Have an idea to explore? [Open an Issue](https://github.com/duongdvh/duongdvh/issues) or reach out below.
+## Projects in development
 
-## Looking for collaborators
+| Project | Goal |
+|---|---|
+| [**SkillLoop**](https://github.com/duongdvh/SkillLoop) · In development | Help people learn through small goals, practice roadmaps, and an AI Coach. |
+| [**Gọn**](https://github.com/duongdvh/Gon) · Growing | Simple digital utilities with a focus on privacy and on-device file processing. [Open the website](https://duongdvh.github.io/Gon/). |
+| [**Creator Auto Studio**](https://github.com/duongdvh/Creator-Auto-Studio) | A desktop app for short videos, AI Skills and content scheduling. |
+| [**Đếm Ngày Yêu**](https://github.com/duongdvh/DemNgayYeu) | A couple's diary with a day counter, memories and shared activities. [Open the website](https://duongdvh.github.io/DemNgayYeu/). |
 
-I'd love to connect with people interested in **using AI for practical work**: creators, designers, developers, testers, documentation writers, and people learning together. You don't need the same role—curiosity, constructive feedback, and respect for tool limitations matter.
+## Open ideas · looking for collaborators
 
-**Get involved:** choose a repository, read its README, and open an Issue about an idea or problem. To contribute code, propose a pull request. You can also send me your idea, goal, and the skills or time you'd like to contribute.
+These are directions to explore together, **not released products**.
+
+| Direction | A possible first step together |
+|---|---|
+| **Video & content with AI** | Explore a workflow from an initial story to finished content. |
+| **AI tools for everyday work** | Pick a repetitive task and find a simpler way to handle it. |
+| **Practical AI skills sharing** | Create clear, hands-on guides for people getting started. |
+
+## Let's collaborate
+
+```mermaid
+flowchart LR
+    A["Idea"] --> B["Share the goal"]
+    B --> C["Experiment with AI"]
+    C --> D["Validate"]
+    D --> E["Improve together"]
+```
 
 <a id="connect"></a>
 ## Connect
