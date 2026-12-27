@@ -38,7 +38,7 @@ Chỉnh nội dung trong đúng khối ngôn ngữ bên dưới, sau đó commit
 
 | Định hướng | Công cụ đồng hành |
 |---|---|
-| Freelancer | All things IT & AI · Claude · Codex · Node.js |
+| Freelancer · All things IT & AI | Claude · Codex · Node.js |
 
 ## Từ ý tưởng đến giá trị cùng AI
 
@@ -145,7 +145,7 @@ flowchart LR
 
 # Hi, I'm Hai Duong
 
-### Freelancer · AI × Web
+### Freelancer | All things IT & AI
 
 <p>
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=20&pause=1000&color=93B8FF&center=true&vCenter=true&width=820&lines=Turning+ideas+into+value;Creating+videos%2C+websites+and+digital+content;Solving+problems+with+AI;Experimenting%2C+building%2C+refining" alt="Turning ideas into value with AI" />
