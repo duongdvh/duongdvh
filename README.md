@@ -38,6 +38,16 @@ flowchart LR
 
 Hiểu vấn đề → thử cùng AI → kiểm tra với người dùng → cải thiện. AI có thể sai; con người vẫn quyết định và chịu trách nhiệm.
 
+
+## Cùng bắt đầu từ một ý tưởng
+
+```mermaid
+flowchart LR
+  I["Ý tưởng"] --> G["Chia sẻ mục tiêu"] --> T["Cùng AI thử nghiệm"] --> K["Kiểm chứng"] --> R["Cùng hoàn thiện"]
+```
+
+Có ý tưởng muốn thử? [Mở Issue](https://github.com/duongdvh/duongdvh/issues) hoặc liên hệ bên dưới để cùng bắt đầu.
+
 ## Tìm người cùng hướng
 
 Mình muốn kết nối với người thích **dùng AI để làm việc thực tế**: người làm nội dung/video, thiết kế, lập trình, kiểm thử, viết tài liệu hoặc người mới muốn cùng học. Không cần cùng một vai trò; điều quan trọng là sẵn sàng thử, đưa phản hồi cụ thể và tôn trọng giới hạn của công cụ.
@@ -49,4 +59,3 @@ Mình muốn kết nối với người thích **dùng AI để làm việc th�
 
 [Telegram · @hackato](https://t.me/hackatoo) · [Zalo](https://zalo.me/0399839304) · [Email](mailto:duongdvh.py@gmail.com)
 
-GitHub: [@duongdvh](https://github.com/duongdvh) · tài khoản liên kết [@hackato-duongdvh](https://github.com/hackato-duongdvh).
