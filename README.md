@@ -112,16 +112,6 @@ flowchart LR
 | **Tiện ích AI cho công việc** | Chọn một việc lặp lại và cùng tìm cách làm gọn hơn. |
 | **Chia sẻ kỹ năng AI** | Tạo hướng dẫn thực hành dễ hiểu cho người mới. |
 
-## Cùng bắt đầu từ một ý tưởng
-
-```mermaid
-flowchart LR
-    A["Ý tưởng"] --> B["Chia sẻ mục tiêu"]
-    B --> C["Cùng AI thử nghiệm"]
-    C --> D["Kiểm chứng"]
-    D --> E["Cùng hoàn thiện"]
-```
-
 <a id="ket-noi"></a>
 ## Kết nối
 

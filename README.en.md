@@ -112,16 +112,6 @@ These are directions to explore together, **not released products**.
 | **AI tools for everyday work** | Pick a repetitive task and find a simpler way to handle it. |
 | **Practical AI skills sharing** | Create clear, hands-on guides for people getting started. |
 
-## Let's collaborate
-
-```mermaid
-flowchart LR
-    A["Idea"] --> B["Share the goal"]
-    B --> C["Experiment with AI"]
-    C --> D["Validate"]
-    D --> E["Improve together"]
-```
-
 <a id="connect"></a>
 ## Connect
 
