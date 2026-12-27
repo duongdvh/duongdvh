@@ -101,7 +101,7 @@ flowchart LR
 
 ## Dự án đang phát triển
 
-| Dự án | Mục tiêu |
+| Dự án | Mục Tiêu |
 |---|---|
 | [**SkillLoop**](https://github.com/duongdvh/SkillLoop) · Đang phát triển | Học kỹ năng qua mục tiêu nhỏ, lộ trình thực hành và AI Coach. |
 | [**Gọn**](https://github.com/duongdvh/Gon) · Đang mở rộng | Tiện ích số gọn nhẹ, ưu tiên riêng tư và xử lý ngay trên thiết bị. [Mở website](https://duongdvh.github.io/Gon/). |
