@@ -114,7 +114,7 @@ flowchart LR
 | Nhóm | Công cụ |
 |---|---|
 | Dev & Terminal | <img src="https://skillicons.dev/icons?i=git&theme=dark" width="32" height="32" alt="Git" title="Git" /> <img src="https://skillicons.dev/icons?i=github&theme=dark" width="32" height="32" alt="GitHub" title="GitHub" /> <img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="32" height="32" alt="VS Code" title="VS Code" /> <img src="https://img.shields.io/badge/%3E_-222222?style=flat-square" width="32" height="32" alt="Termux" title="Termux" /> <img src="https://img.shields.io/badge/CMD-333333?style=flat-square" width="32" height="32" alt="CMD" title="CMD" /> <img src="https://skillicons.dev/icons?i=powershell&theme=dark" width="32" height="32" alt="PowerShell 7" title="PowerShell 7" /> <img src="https://skillicons.dev/icons?i=bash&theme=dark" width="32" height="32" alt="Bash" title="Bash" /> |
-| Design & OS | <img src="https://cdn.simpleicons.org/canva/00C4CC" width="32" height="32" alt="Canva" title="Canva" /> <img src="https://skillicons.dev/icons?i=ubuntu&theme=dark" width="32" height="32" alt="Ubuntu" title="Ubuntu" /> <img src="https://skillicons.dev/icons?i=linux&theme=dark" width="32" height="32" alt="Linux" title="Linux" /> |
+| Design & OS | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/canva/canva-original.svg" width="32" height="32" alt="Canva" title="Canva" /> <img src="https://skillicons.dev/icons?i=ubuntu&theme=dark" width="32" height="32" alt="Ubuntu" title="Ubuntu" /> <img src="https://skillicons.dev/icons?i=linux&theme=dark" width="32" height="32" alt="Linux" title="Linux" /> |
 
 </details>
 
@@ -231,7 +231,7 @@ These are directions to explore together, **not released products**.
 | Category | Tools |
 |---|---|
 | Dev & Terminal | <img src="https://skillicons.dev/icons?i=git&theme=dark" width="32" height="32" alt="Git" title="Git" /> <img src="https://skillicons.dev/icons?i=github&theme=dark" width="32" height="32" alt="GitHub" title="GitHub" /> <img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="32" height="32" alt="VS Code" title="VS Code" /> <img src="https://img.shields.io/badge/%3E_-222222?style=flat-square" width="32" height="32" alt="Termux" title="Termux" /> <img src="https://img.shields.io/badge/CMD-333333?style=flat-square" width="32" height="32" alt="CMD" title="CMD" /> <img src="https://skillicons.dev/icons?i=powershell&theme=dark" width="32" height="32" alt="PowerShell 7" title="PowerShell 7" /> <img src="https://skillicons.dev/icons?i=bash&theme=dark" width="32" height="32" alt="Bash" title="Bash" /> |
-| Design & OS | <img src="https://cdn.simpleicons.org/canva/00C4CC" width="32" height="32" alt="Canva" title="Canva" /> <img src="https://skillicons.dev/icons?i=ubuntu&theme=dark" width="32" height="32" alt="Ubuntu" title="Ubuntu" /> <img src="https://skillicons.dev/icons?i=linux&theme=dark" width="32" height="32" alt="Linux" title="Linux" /> |
+| Design & OS | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/canva/canva-original.svg" width="32" height="32" alt="Canva" title="Canva" /> <img src="https://skillicons.dev/icons?i=ubuntu&theme=dark" width="32" height="32" alt="Ubuntu" title="Ubuntu" /> <img src="https://skillicons.dev/icons?i=linux&theme=dark" width="32" height="32" alt="Linux" title="Linux" /> |
 
 </details>
 
