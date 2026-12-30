@@ -1,6 +1,4 @@
-<p align="right">
-  <a href="./README.en.md"><img src="https://img.shields.io/badge/EN-Read_in_English-93B8FF?style=for-the-badge&labelColor=0b1714" alt="Read the profile in English" /></a>
-</p>
+<p align="right"><a href="./README.md"><img src="https://img.shields.io/badge/VN-Ti%E1%BA%BFng%20Vi%E1%BB%87t-138c78?style=for-the-badge" alt="Tiếng Việt"></a> <a href="./README.en.md"><img src="https://img.shields.io/badge/EN-English-355d91?style=for-the-badge" alt="English"></a></p>
 
 <div align="center">
 
@@ -16,6 +14,23 @@
 *Có ý tưởng? Mình cùng AI biến nó thành video, website, nội dung số hoặc giải pháp có ích.*
 
 </div>
+
+<p align="center"><strong>Hồ sơ GitHub và các dự án AI × Web.</strong></p>
+
+<p align="center">[Mở ứng dụng / Tải về](https://duongdvh.github.io/Profile/) · [GitHub](https://github.com/duongdvh/duongdvh)</p>
+
+<p align="center"><img src="docs/images/overview.svg" alt="Hải Dương · HACKATO" width="880"></p>
+
+<p align="center"><sub>Hình minh họa tính năng, không phải ảnh chụp giao diện.</sub></p>
+
+| Điểm nổi bật | Mô tả |
+| :-- | :-- |
+| 01 | Các dự án chọn lọc |
+| 02 | Portfolio và liên hệ |
+| 03 | Hoạt động GitHub |
+
+---
+
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=800&size=22&pause=1000&color=73F5C5&center=true&vCenter=true&width=680&lines=HAI+DUONG;HACKATO+%C2%B7+%40hackato;Freelancer+%C2%B7+AI+%C3%97+Web" alt="HAI DUONG · HACKATO · @hackato · Freelancer AI × Web" />
