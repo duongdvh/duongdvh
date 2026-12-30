@@ -1,4 +1,6 @@
-<p align="right"><a href="./README.md"><img src="https://img.shields.io/badge/VN-Ti%E1%BA%BFng%20Vi%E1%BB%87t-138c78?style=for-the-badge" alt="Tiếng Việt"></a> <a href="./README.en.md"><img src="https://img.shields.io/badge/EN-English-355d91?style=for-the-badge" alt="English"></a></p>
+<p align="right">
+  <a href="./README.md"><img src="https://img.shields.io/badge/VN-Xem_ti%E1%BA%BFng_Vi%E1%BB%87t-73F5C5?style=for-the-badge&labelColor=0b1714" alt="Xem phiên bản tiếng Việt" /></a>
+</p>
 
 <div align="center">
 
@@ -14,23 +16,6 @@
 *Have an idea? I work with AI to turn it into a video, website, digital content, or a useful solution.*
 
 </div>
-
-<p align="center"><strong>GitHub profile and AI × Web projects.</strong></p>
-
-<p align="center">[Open / Download](https://duongdvh.github.io/Profile/) · [GitHub](https://github.com/duongdvh/duongdvh)</p>
-
-<p align="center"><img src="docs/images/overview.svg" alt="Hải Dương · HACKATO" width="880"></p>
-
-<p align="center"><sub>Concept illustration, not an application screenshot.</sub></p>
-
-| Highlights | Overview |
-| :-- | :-- |
-| 01 | Featured projects |
-| 02 | Portfolio and contact |
-| 03 | GitHub activity |
-
----
-
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=800&size=22&pause=1000&color=73F5C5&center=true&vCenter=true&width=680&lines=HAI+DUONG;HACKATO+%C2%B7+%40hackato;Freelancer+%C2%B7+AI+%C3%97+Web" alt="HAI DUONG · HACKATO · @hackato · Freelancer AI × Web" />
