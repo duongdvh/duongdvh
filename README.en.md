@@ -25,18 +25,7 @@
 
 ## From idea to value with AI
 
-```mermaid
-flowchart LR
-    I["An idea"] --> A["Work with AI<br/>explore · try · create"]
-    A --> V["Video"]
-    A --> W["Web"]
-    A --> S["Solutions"]
-    A --> K["AI guides"]
-    V --> R["Useful outcomes"]
-    W --> R
-    S --> R
-    K --> R
-```
+![From idea to value with AI diagram](./assets/diagrams/idea-to-value-en.svg)
 
 ## AI can help; the decisions remain yours
 
@@ -50,12 +39,7 @@ flowchart LR
 
 ## How I approach a project
 
-```mermaid
-flowchart LR
-    A["01 · Understand<br/>Goal · people"] --> B["02 · Try with AI<br/>Idea · first draft"]
-    B --> C["03 · Review<br/>Feedback · quality"]
-    C --> D["04 · Refine<br/>Share · improve"]
-```
+![Four-step project approach diagram](./assets/diagrams/approach-en.svg)
 
 ## Projects in development
 
