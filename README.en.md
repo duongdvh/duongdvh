@@ -23,10 +23,6 @@
 
 ---
 
-## From idea to value with AI
-
-![From idea to value with AI diagram](./assets/diagrams/idea-to-value-en.svg)
-
 ## AI can help; the decisions remain yours
 
 | How it's used | What AI does | What you do | Examples |
@@ -45,20 +41,30 @@
 
 | Project | Goal |
 |---|---|
-| [**SkillLoop**](https://github.com/duongdvh/SkillLoop) · In development | Help people learn through small goals, practice roadmaps, and an AI Coach. |
-| [**Gọn**](https://github.com/duongdvh/Gon) · Growing | Simple digital utilities with a focus on privacy and on-device file processing. [Open the website](https://duongdvh.github.io/Gon/). |
-| [**Creator Auto Studio**](https://github.com/duongdvh/Creator-Auto-Studio) | A desktop app for short videos, AI Skills and content scheduling. |
-| [**Đếm Ngày Yêu**](https://github.com/duongdvh/DemNgayYeu) | A couple's diary with a day counter, memories and shared activities. [Open the website](https://duongdvh.github.io/DemNgayYeu/). |
+| [**Loto-tet**](https://github.com/duongdvh/Loto-tet) | A multiplayer Tết bingo game with real-time room state. |
+| [**Smooth PRM**](https://github.com/duongdvh/HD-Smooth-PRM) | A customizable Windows workspace with a taskbar, clipboard tools, and utilities. |
+| [**SkillLoop**](https://github.com/duongdvh/SkillLoop) | Learn through roadmaps and hands-on projects, with an AI Coach when configured. |
+| [**Creator Auto Studio**](https://github.com/duongdvh/Creator-Auto-Studio) | A Windows studio for video workflows, AI Skills, and publishing plans. |
+| [**AI Life Assistant**](https://github.com/duongdvh/life-assistant) | A personal assistant for tasks, goals, habits, and optional AI chat. |
 
-## Open ideas · looking for collaborators
+## Projects with a working version
 
-These are directions to explore together, **not released products**.
-
-| Direction | A possible first step together |
+| Project | Goal |
 |---|---|
-| **Video & content with AI** | Explore a workflow from an initial story to finished content. |
-| **AI tools for everyday work** | Pick a repetitive task and find a simpler way to handle it. |
-| **Practical AI skills sharing** | Create clear, hands-on guides for people getting started. |
+| [**Gọn**](https://github.com/duongdvh/Gon) | Web tools for PDFs, images, text, and QR codes, with a focus on privacy. [Open the website](https://duongdvh.github.io/Gon/). |
+| [**PC-MASTER**](https://github.com/duongdvh/PC-MASTER) | A Windows app for software management, system timers, and PC monitoring. |
+| [**NEON DRIFT**](https://github.com/duongdvh/neon-drift) | An arcade game with a campaign, online modes, and touch controls. |
+| **Interactive websites** | [DemNgayYeu](https://github.com/duongdvh/DemNgayYeu) · [Heart Effects](https://github.com/duongdvh/HieuUngTraiTym) · [NhaGiaoVN](https://github.com/duongdvh/NhaGiaoVN) · [Shop Badge](https://github.com/duongdvh/shop-badge). |
+
+## Future directions · looking for collaborators
+
+These are ideas to explore together, not release commitments.
+
+| Direction | A possible first step |
+|---|---|
+| **AI video & content workflow** | Try a workflow from idea to finished video, with a human review before publishing. |
+| **AI assistant for personal work** | Pick a task, goal, or habit scenario to prototype and gather feedback. |
+| **Practical AI skills sharing** | Build a short guide that helps beginners apply AI to one specific task. |
 
 <a id="connect"></a>
 ## Connect
