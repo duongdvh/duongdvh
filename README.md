@@ -25,18 +25,7 @@
 
 ## Từ ý tưởng đến giá trị cùng AI
 
-```mermaid
-flowchart LR
-    I["Ý tưởng"] --> A["Cùng AI<br/>khám phá · thử · tạo"]
-    A --> V["Video"]
-    A --> W["Website"]
-    A --> S["Giải pháp"]
-    A --> K["Hướng dẫn AI"]
-    V --> R["Giá trị dùng được"]
-    W --> R
-    S --> R
-    K --> R
-```
+![Sơ đồ từ ý tưởng đến giá trị cùng AI](./assets/diagrams/idea-to-value-vi.svg)
 
 ## AI hỗ trợ, quyết định vẫn ở bạn
 
@@ -50,12 +39,7 @@ flowchart LR
 
 ## Cách mình tiếp cận
 
-```mermaid
-flowchart LR
-    A["01 · Hiểu đúng<br/>Mục tiêu · người dùng"] --> B["02 · Thử cùng AI<br/>Ý tưởng · bản đầu"]
-    B --> C["03 · Kiểm tra<br/>Phản hồi · chất lượng"]
-    C --> D["04 · Hoàn thiện<br/>Chia sẻ · cải tiến"]
-```
+![Sơ đồ cách mình tiếp cận dự án theo bốn bước](./assets/diagrams/approach-vi.svg)
 
 ## Dự án đang được phát triển
 
