@@ -8,9 +8,10 @@ Chỉnh nội dung trong đúng khối ngôn ngữ bên dưới, sau đó commit
 - `README.md` và `README.en.md` là file được tạo tự động; thay đổi trực tiếp ở đó sẽ bị ghi đè khi nguồn chạy.
 
 <!-- README:vi:start -->
-<p align="right">
-  <a href="./README.en.md"><img src="https://img.shields.io/badge/EN-Read_in_English-93B8FF?style=for-the-badge&labelColor=0b1714" alt="Read the profile in English" /></a>
-</p>
+<div align="right">
+  <a href="README.md"><img src="https://img.shields.io/badge/Tiếng_Việt-red" alt="Tiếng Việt"></a>
+  <a href="README.en.md"><img src="https://img.shields.io/badge/English-blue" alt="English"></a>
+</div>
 
 <div align="center">
 
@@ -33,20 +34,14 @@ Chỉnh nội dung trong đúng khối ngôn ngữ bên dưới, sau đó commit
 
 ---
 
-## Từ ý tưởng đến giá trị cùng AI
+## Mục lục
 
-```mermaid
-flowchart LR
-    I["Ý tưởng"] --> A["Cùng AI<br/>khám phá · thử · tạo"]
-    A --> V["Video"]
-    A --> W["Website"]
-    A --> S["Giải pháp"]
-    A --> K["Hướng dẫn AI"]
-    V --> R["Giá trị dùng được"]
-    W --> R
-    S --> R
-    K --> R
-```
+- [AI hỗ trợ, quyết định vẫn ở bạn](#ai-hỗ-trợ-quyết-định-vẫn-ở-bạn)
+- [Cách mình tiếp cận](#cách-mình-tiếp-cận)
+- [Dự án đang phát triển](#dự-án-đang-phát-triển)
+- [Dự án đã có bản chạy](#dự-án-đã-có-bản-chạy)
+- [Hướng sắp phát triển · tìm người đồng hành](#hướng-sắp-phát-triển--tìm-người-đồng-hành)
+- [Kết nối](#kết-nối)
 
 ## AI hỗ trợ, quyết định vẫn ở bạn
 
@@ -60,31 +55,36 @@ flowchart LR
 
 ## Cách mình tiếp cận
 
-```mermaid
-flowchart LR
-    A["01 · Hiểu đúng<br/>Mục tiêu · người dùng"] --> B["02 · Thử cùng AI<br/>Ý tưởng · bản đầu"]
-    B --> C["03 · Kiểm tra<br/>Phản hồi · chất lượng"]
-    C --> D["04 · Hoàn thiện<br/>Chia sẻ · cải tiến"]
-```
+![Sơ đồ cách mình tiếp cận dự án theo bốn bước](./assets/diagrams/approach-vi.svg)
 
-## Dự án đang được phát triển
+## Dự án đang phát triển
 
-| Dự án | Mục Tiêu |
+| Dự án | Mục tiêu |
 |---|---|
-| [**SkillLoop**](https://github.com/duongdvh/SkillLoop) · Đang phát triển | Học kỹ năng qua mục tiêu nhỏ, lộ trình thực hành và AI Coach. |
-| [**Gọn**](https://github.com/duongdvh/Gon) · Đang mở rộng | Tiện ích số gọn nhẹ, ưu tiên riêng tư và xử lý ngay trên thiết bị. [Mở website](https://duongdvh.github.io/Gon/). |
-| [**Creator Auto Studio**](https://github.com/duongdvh/Creator-Auto-Studio) | Ứng dụng tạo video ngắn, quản lý AI Skills và lập lịch nội dung. |
-| [**Đếm Ngày Yêu**](https://github.com/duongdvh/DemNgayYeu) | Nhật ký cặp đôi với bộ đếm ngày, kỷ niệm và hoạt động chung. [Mở website](https://duongdvh.github.io/DemNgayYeu/). |
+| [**Loto-tet**](https://github.com/duongdvh/Loto-tet) | Trò chơi lô tô Tết nhiều người, đồng bộ phòng chơi theo thời gian thực. |
+| [**Smooth PRM**](https://github.com/duongdvh/HD-Smooth-PRM) | Môi trường làm việc Windows tùy chỉnh với taskbar, clipboard và công cụ tiện ích. |
+| [**SkillLoop**](https://github.com/duongdvh/SkillLoop) | Học kỹ năng qua lộ trình và dự án thực hành, có AI Coach tùy cấu hình. |
+| [**Creator Auto Studio**](https://github.com/duongdvh/Creator-Auto-Studio) | Studio Windows hỗ trợ quy trình video, AI Skills và kế hoạch xuất bản. |
+| [**AI Life Assistant**](https://github.com/duongdvh/life-assistant) | Gom công việc, mục tiêu, thói quen và trò chuyện AI tùy chọn vào một trợ lý cá nhân. |
 
-## Ý tưởng mở · tìm người đồng hành
+## Dự án đã có bản chạy
 
-Đây là các hướng cùng thử nghiệm, **chưa phải sản phẩm đã phát hành**.
-
-| Hướng | Bước có thể cùng làm |
+| Dự án | Mục tiêu |
 |---|---|
-| **Video & nội dung cùng AI** | Thử quy trình từ câu chuyện đến nội dung hoàn chỉnh. |
-| **Tiện ích AI cho công việc** | Chọn một việc lặp lại và cùng tìm cách làm gọn hơn. |
-| **Chia sẻ kỹ năng AI** | Tạo hướng dẫn thực hành dễ hiểu cho người mới. |
+| [**Gọn**](https://github.com/duongdvh/Gon) | Bộ công cụ web cho PDF, hình ảnh, văn bản và QR, chú trọng xử lý riêng tư. [Mở website](https://duongdvh.github.io/Gon/). |
+| [**PC-MASTER**](https://github.com/duongdvh/PC-MASTER) | Ứng dụng Windows quản lý phần mềm, hẹn giờ hệ thống và theo dõi PC. |
+| [**NEON DRIFT**](https://github.com/duongdvh/neon-drift) | Game arcade có chiến dịch, chế độ chơi online và hỗ trợ điều khiển cảm ứng. |
+| **Website tương tác** | [Đếm Ngày Yêu](https://github.com/duongdvh/DemNgayYeu) · [Hiệu ứng Trái Tim](https://github.com/duongdvh/HieuUngTraiTym) · [NhaGiaoVN](https://github.com/duongdvh/NhaGiaoVN) · [Shop Badge](https://github.com/duongdvh/shop-badge). |
+
+## Hướng sắp phát triển · tìm người đồng hành
+
+Các mục dưới đây là hướng dự kiến để cùng thử nghiệm, chưa phải cam kết phát hành.
+
+| Hướng | Bước khởi đầu có thể cùng làm |
+|---|---|
+| **Quy trình video & nội dung với AI** | Thử một quy trình từ ý tưởng đến video hoàn chỉnh, có bước người làm kiểm tra trước khi xuất bản. |
+| **Trợ lý AI cho công việc cá nhân** | Chọn một tình huống về công việc, mục tiêu hoặc thói quen để làm thử và lấy phản hồi. |
+| **Chia sẻ kỹ năng AI thực hành** | Cùng xây một hướng dẫn ngắn, giúp người mới áp dụng AI vào một việc cụ thể. |
 
 <a id="ket-noi"></a>
 ## Kết nối
@@ -93,9 +93,10 @@ flowchart LR
 <!-- README:vi:end -->
 
 <!-- README:en:start -->
-<p align="right">
-  <a href="./README.md"><img src="https://img.shields.io/badge/VN-Xem_ti%E1%BA%BFng_Vi%E1%BB%87t-73F5C5?style=for-the-badge&labelColor=0b1714" alt="Xem phiên bản tiếng Việt" /></a>
-</p>
+<div align="right">
+  <a href="README.md"><img src="https://img.shields.io/badge/Tiếng_Việt-red" alt="Tiếng Việt"></a>
+  <a href="README.en.md"><img src="https://img.shields.io/badge/English-blue" alt="English"></a>
+</div>
 
 <div align="center">
 
@@ -118,20 +119,14 @@ flowchart LR
 
 ---
 
-## From idea to value with AI
+## Table of contents
 
-```mermaid
-flowchart LR
-    I["An idea"] --> A["Work with AI<br/>explore · try · create"]
-    A --> V["Video"]
-    A --> W["Web"]
-    A --> S["Solutions"]
-    A --> K["AI guides"]
-    V --> R["Useful outcomes"]
-    W --> R
-    S --> R
-    K --> R
-```
+- [AI can help; the decisions remain yours](#ai-can-help-the-decisions-remain-yours)
+- [How I approach a project](#how-i-approach-a-project)
+- [Projects in development](#projects-in-development)
+- [Projects with a working version](#projects-with-a-working-version)
+- [Future directions · looking for collaborators](#future-directions--looking-for-collaborators)
+- [Connect](#connect)
 
 ## AI can help; the decisions remain yours
 
@@ -145,31 +140,36 @@ flowchart LR
 
 ## How I approach a project
 
-```mermaid
-flowchart LR
-    A["01 · Understand<br/>Goal · people"] --> B["02 · Try with AI<br/>Idea · first draft"]
-    B --> C["03 · Review<br/>Feedback · quality"]
-    C --> D["04 · Refine<br/>Share · improve"]
-```
+![Four-step project approach diagram](./assets/diagrams/approach-en.svg)
 
 ## Projects in development
 
 | Project | Goal |
 |---|---|
-| [**SkillLoop**](https://github.com/duongdvh/SkillLoop) · In development | Help people learn through small goals, practice roadmaps, and an AI Coach. |
-| [**Gọn**](https://github.com/duongdvh/Gon) · Growing | Simple digital utilities with a focus on privacy and on-device file processing. [Open the website](https://duongdvh.github.io/Gon/). |
-| [**Creator Auto Studio**](https://github.com/duongdvh/Creator-Auto-Studio) | A desktop app for short videos, AI Skills and content scheduling. |
-| [**Đếm Ngày Yêu**](https://github.com/duongdvh/DemNgayYeu) | A couple's diary with a day counter, memories and shared activities. [Open the website](https://duongdvh.github.io/DemNgayYeu/). |
+| [**Loto-tet**](https://github.com/duongdvh/Loto-tet) | A multiplayer Tết bingo game with real-time room state. |
+| [**Smooth PRM**](https://github.com/duongdvh/HD-Smooth-PRM) | A customizable Windows workspace with a taskbar, clipboard tools, and utilities. |
+| [**SkillLoop**](https://github.com/duongdvh/SkillLoop) | Learn through roadmaps and hands-on projects, with an AI Coach when configured. |
+| [**Creator Auto Studio**](https://github.com/duongdvh/Creator-Auto-Studio) | A Windows studio for video workflows, AI Skills, and publishing plans. |
+| [**AI Life Assistant**](https://github.com/duongdvh/life-assistant) | A personal assistant for tasks, goals, habits, and optional AI chat. |
 
-## Open ideas · looking for collaborators
+## Projects with a working version
 
-These are directions to explore together, **not released products**.
-
-| Direction | A possible first step together |
+| Project | Goal |
 |---|---|
-| **Video & content with AI** | Explore a workflow from an initial story to finished content. |
-| **AI tools for everyday work** | Pick a repetitive task and find a simpler way to handle it. |
-| **Practical AI skills sharing** | Create clear, hands-on guides for people getting started. |
+| [**Gọn**](https://github.com/duongdvh/Gon) | Web tools for PDFs, images, text, and QR codes, with a focus on privacy. [Open the website](https://duongdvh.github.io/Gon/). |
+| [**PC-MASTER**](https://github.com/duongdvh/PC-MASTER) | A Windows app for software management, system timers, and PC monitoring. |
+| [**NEON DRIFT**](https://github.com/duongdvh/neon-drift) | An arcade game with a campaign, online modes, and touch controls. |
+| **Interactive websites** | [DemNgayYeu](https://github.com/duongdvh/DemNgayYeu) · [Heart Effects](https://github.com/duongdvh/HieuUngTraiTym) · [NhaGiaoVN](https://github.com/duongdvh/NhaGiaoVN) · [Shop Badge](https://github.com/duongdvh/shop-badge). |
+
+## Future directions · looking for collaborators
+
+These are ideas to explore together, not release commitments.
+
+| Direction | A possible first step |
+|---|---|
+| **AI video & content workflow** | Try a workflow from idea to finished video, with a human review before publishing. |
+| **AI assistant for personal work** | Pick a task, goal, or habit scenario to prototype and gather feedback. |
+| **Practical AI skills sharing** | Build a short guide that helps beginners apply AI to one specific task. |
 
 <a id="connect"></a>
 ## Connect

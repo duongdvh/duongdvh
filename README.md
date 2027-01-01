@@ -1,6 +1,7 @@
-<p align="right">
-  <a href="./README.en.md"><img src="https://img.shields.io/badge/EN-Read_in_English-93B8FF?style=for-the-badge&labelColor=0b1714" alt="Read the profile in English" /></a>
-</p>
+<div align="right">
+  <a href="README.md"><img src="https://img.shields.io/badge/Tiếng_Việt-red" alt="Tiếng Việt"></a>
+  <a href="README.en.md"><img src="https://img.shields.io/badge/English-blue" alt="English"></a>
+</div>
 
 <div align="center">
 
@@ -22,6 +23,15 @@
 </p>
 
 ---
+
+## Mục lục
+
+- [AI hỗ trợ, quyết định vẫn ở bạn](#ai-hỗ-trợ-quyết-định-vẫn-ở-bạn)
+- [Cách mình tiếp cận](#cách-mình-tiếp-cận)
+- [Dự án đang phát triển](#dự-án-đang-phát-triển)
+- [Dự án đã có bản chạy](#dự-án-đã-có-bản-chạy)
+- [Hướng sắp phát triển · tìm người đồng hành](#hướng-sắp-phát-triển--tìm-người-đồng-hành)
+- [Kết nối](#kết-nối)
 
 ## AI hỗ trợ, quyết định vẫn ở bạn
 
