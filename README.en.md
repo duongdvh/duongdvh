@@ -1,6 +1,7 @@
-<p align="right">
-  <a href="./README.md"><img src="https://img.shields.io/badge/VN-Xem_ti%E1%BA%BFng_Vi%E1%BB%87t-73F5C5?style=for-the-badge&labelColor=0b1714" alt="Xem phiên bản tiếng Việt" /></a>
-</p>
+<div align="right">
+  <a href="README.md"><img src="https://img.shields.io/badge/Tiếng_Việt-red" alt="Tiếng Việt"></a>
+  <a href="README.en.md"><img src="https://img.shields.io/badge/English-blue" alt="English"></a>
+</div>
 
 <div align="center">
 
@@ -22,6 +23,15 @@
 </p>
 
 ---
+
+## Table of contents
+
+- [AI can help; the decisions remain yours](#ai-can-help-the-decisions-remain-yours)
+- [How I approach a project](#how-i-approach-a-project)
+- [Projects in development](#projects-in-development)
+- [Projects with a working version](#projects-with-a-working-version)
+- [Future directions · looking for collaborators](#future-directions--looking-for-collaborators)
+- [Connect](#connect)
 
 ## AI can help; the decisions remain yours
 
