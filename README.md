@@ -23,10 +23,6 @@
 
 ---
 
-## Từ ý tưởng đến giá trị cùng AI
-
-![Sơ đồ từ ý tưởng đến giá trị cùng AI](./assets/diagrams/idea-to-value-vi.svg)
-
 ## AI hỗ trợ, quyết định vẫn ở bạn
 
 | Cách dùng | Vai trò của AI | Vai trò của bạn | Ví dụ |
@@ -41,24 +37,34 @@
 
 ![Sơ đồ cách mình tiếp cận dự án theo bốn bước](./assets/diagrams/approach-vi.svg)
 
-## Dự án đang được phát triển
+## Dự án đang phát triển
 
-| Dự án | Mục Tiêu |
+| Dự án | Mục tiêu |
 |---|---|
-| [**SkillLoop**](https://github.com/duongdvh/SkillLoop) · Đang phát triển | Học kỹ năng qua mục tiêu nhỏ, lộ trình thực hành và AI Coach. |
-| [**Gọn**](https://github.com/duongdvh/Gon) · Đang mở rộng | Tiện ích số gọn nhẹ, ưu tiên riêng tư và xử lý ngay trên thiết bị. [Mở website](https://duongdvh.github.io/Gon/). |
-| [**Creator Auto Studio**](https://github.com/duongdvh/Creator-Auto-Studio) | Ứng dụng tạo video ngắn, quản lý AI Skills và lập lịch nội dung. |
-| [**Đếm Ngày Yêu**](https://github.com/duongdvh/DemNgayYeu) | Nhật ký cặp đôi với bộ đếm ngày, kỷ niệm và hoạt động chung. [Mở website](https://duongdvh.github.io/DemNgayYeu/). |
+| [**Loto-tet**](https://github.com/duongdvh/Loto-tet) | Trò chơi lô tô Tết nhiều người, đồng bộ phòng chơi theo thời gian thực. |
+| [**Smooth PRM**](https://github.com/duongdvh/HD-Smooth-PRM) | Môi trường làm việc Windows tùy chỉnh với taskbar, clipboard và công cụ tiện ích. |
+| [**SkillLoop**](https://github.com/duongdvh/SkillLoop) | Học kỹ năng qua lộ trình và dự án thực hành, có AI Coach tùy cấu hình. |
+| [**Creator Auto Studio**](https://github.com/duongdvh/Creator-Auto-Studio) | Studio Windows hỗ trợ quy trình video, AI Skills và kế hoạch xuất bản. |
+| [**AI Life Assistant**](https://github.com/duongdvh/life-assistant) | Gom công việc, mục tiêu, thói quen và trò chuyện AI tùy chọn vào một trợ lý cá nhân. |
 
-## Ý tưởng mở · tìm người đồng hành
+## Dự án đã có bản chạy
 
-Đây là các hướng cùng thử nghiệm, **chưa phải sản phẩm đã phát hành**.
-
-| Hướng | Bước có thể cùng làm |
+| Dự án | Mục tiêu |
 |---|---|
-| **Video & nội dung cùng AI** | Thử quy trình từ câu chuyện đến nội dung hoàn chỉnh. |
-| **Tiện ích AI cho công việc** | Chọn một việc lặp lại và cùng tìm cách làm gọn hơn. |
-| **Chia sẻ kỹ năng AI** | Tạo hướng dẫn thực hành dễ hiểu cho người mới. |
+| [**Gọn**](https://github.com/duongdvh/Gon) | Bộ công cụ web cho PDF, hình ảnh, văn bản và QR, chú trọng xử lý riêng tư. [Mở website](https://duongdvh.github.io/Gon/). |
+| [**PC-MASTER**](https://github.com/duongdvh/PC-MASTER) | Ứng dụng Windows quản lý phần mềm, hẹn giờ hệ thống và theo dõi PC. |
+| [**NEON DRIFT**](https://github.com/duongdvh/neon-drift) | Game arcade có chiến dịch, chế độ chơi online và hỗ trợ điều khiển cảm ứng. |
+| **Website tương tác** | [Đếm Ngày Yêu](https://github.com/duongdvh/DemNgayYeu) · [Hiệu ứng Trái Tim](https://github.com/duongdvh/HieuUngTraiTym) · [NhaGiaoVN](https://github.com/duongdvh/NhaGiaoVN) · [Shop Badge](https://github.com/duongdvh/shop-badge). |
+
+## Hướng sắp phát triển · tìm người đồng hành
+
+Các mục dưới đây là hướng dự kiến để cùng thử nghiệm, chưa phải cam kết phát hành.
+
+| Hướng | Bước khởi đầu có thể cùng làm |
+|---|---|
+| **Quy trình video & nội dung với AI** | Thử một quy trình từ ý tưởng đến video hoàn chỉnh, có bước người làm kiểm tra trước khi xuất bản. |
+| **Trợ lý AI cho công việc cá nhân** | Chọn một tình huống về công việc, mục tiêu hoặc thói quen để làm thử và lấy phản hồi. |
+| **Chia sẻ kỹ năng AI thực hành** | Cùng xây một hướng dẫn ngắn, giúp người mới áp dụng AI vào một việc cụ thể. |
 
 <a id="ket-noi"></a>
 ## Kết nối
