@@ -1,0 +1,10 @@
+name: Tài liệu
+description: Đề xuất sửa tài liệu
+title: "docs: "
+body:
+  - type: textarea
+    id: details
+    attributes:
+      label: Trang cần sửa và nội dung đề xuất
+    validations:
+      required: true
