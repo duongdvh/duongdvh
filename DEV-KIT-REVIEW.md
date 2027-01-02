@@ -4,7 +4,7 @@ PR này giữ nguyên README.md, README.en.md, PROFILE_README_SOURCE.md, LICENSE
 
 ## Activity
 
-Chưa thêm activity.yml hoặc bật ngoại lệ push trực tiếp. GitHub cho thấy main không được đánh dấu protected và danh sách rulesets trả về rỗng, nhưng quyền kết nối hiện tại không cho đọc chi tiết branch protection hoặc cấu hình quyền Actions. Workflow sync-profile-readmes.yml hiện có cũng push README được sinh lên main. Cần chủ sở hữu xác nhận các quy tắc và quyền trước khi quyết định ngoại lệ cho activity.yml; không tắt bảo vệ nhánh.
+Theo quyết định của chủ sở hữu, không thêm activity.yml cho repo profile. Workflow sync-profile-readmes.yml hiện có vẫn hoạt động như trước và được giữ nguyên; không mở rộng ngoại lệ push trực tiếp.
 
 ## Thông báo
 
@@ -14,5 +14,4 @@ Telegram workflow chỉ được đề xuất trong PR; các secrets TELEGRAM_BO
 
 - [ ] Kiểm tra Telegram thực tế cho push, PR, issue và comment; PR fork thiếu secrets được bỏ qua.
 - [ ] Xác minh webhook Discord hiện có, bổ sung sự kiện cần thiết và kiểm tra tin nhận được.
-- [ ] Sau khi quyết định về Activity, kiểm tra bot cập nhật ACTIVITY.md và quyền push nhánh mặc định.
 - [ ] Giữ README và nguồn sinh đồng bộ theo CONTRIBUTING.md.
