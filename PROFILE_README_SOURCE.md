@@ -34,15 +34,6 @@ Chỉnh nội dung trong đúng khối ngôn ngữ bên dưới, sau đó commit
 
 ---
 
-## Mục lục
-
-- [AI hỗ trợ, quyết định vẫn ở bạn](#ai-hỗ-trợ-quyết-định-vẫn-ở-bạn)
-- [Cách mình tiếp cận](#cách-mình-tiếp-cận)
-- [Dự án đang phát triển](#dự-án-đang-phát-triển)
-- [Dự án đã có bản chạy](#dự-án-đã-có-bản-chạy)
-- [Hướng sắp phát triển · tìm người đồng hành](#hướng-sắp-phát-triển--tìm-người-đồng-hành)
-- [Kết nối](#kết-nối)
-
 ## AI hỗ trợ, quyết định vẫn ở bạn
 
 | Cách dùng | Vai trò của AI | Vai trò của bạn | Ví dụ |
@@ -118,15 +109,6 @@ Các mục dưới đây là hướng dự kiến để cùng thử nghiệm, ch
 </p>
 
 ---
-
-## Table of contents
-
-- [AI can help; the decisions remain yours](#ai-can-help-the-decisions-remain-yours)
-- [How I approach a project](#how-i-approach-a-project)
-- [Projects in development](#projects-in-development)
-- [Projects with a working version](#projects-with-a-working-version)
-- [Future directions · looking for collaborators](#future-directions--looking-for-collaborators)
-- [Connect](#connect)
 
 ## AI can help; the decisions remain yours
 

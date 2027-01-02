@@ -24,15 +24,6 @@
 
 ---
 
-## Table of contents
-
-- [AI can help; the decisions remain yours](#ai-can-help-the-decisions-remain-yours)
-- [How I approach a project](#how-i-approach-a-project)
-- [Projects in development](#projects-in-development)
-- [Projects with a working version](#projects-with-a-working-version)
-- [Future directions · looking for collaborators](#future-directions--looking-for-collaborators)
-- [Connect](#connect)
-
 ## AI can help; the decisions remain yours
 
 | How it's used | What AI does | What you do | Examples |
