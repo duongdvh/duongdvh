@@ -24,15 +24,6 @@
 
 ---
 
-## Mục lục
-
-- [AI hỗ trợ, quyết định vẫn ở bạn](#ai-hỗ-trợ-quyết-định-vẫn-ở-bạn)
-- [Cách mình tiếp cận](#cách-mình-tiếp-cận)
-- [Dự án đang phát triển](#dự-án-đang-phát-triển)
-- [Dự án đã có bản chạy](#dự-án-đã-có-bản-chạy)
-- [Hướng sắp phát triển · tìm người đồng hành](#hướng-sắp-phát-triển--tìm-người-đồng-hành)
-- [Kết nối](#kết-nối)
-
 ## AI hỗ trợ, quyết định vẫn ở bạn
 
 | Cách dùng | Vai trò của AI | Vai trò của bạn | Ví dụ |
