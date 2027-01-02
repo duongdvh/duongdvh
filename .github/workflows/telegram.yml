@@ -1,0 +1,61 @@
+name: Telegram notifications
+on:
+  push:
+  issues:
+  issue_comment:
+  pull_request:
+    types: [opened, edited, synchronize, reopened, closed]
+  pull_request_review:
+    types: [submitted]
+  pull_request_review_comment:
+    types: [created]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send Telegram message
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          PR_FROM_FORK: ${{ github.event.pull_request.head.repo.fork }}
+          EVENT_NAME: ${{ github.event_name }}
+          EVENT_ACTION: ${{ github.event.action }}
+          ACTOR: ${{ github.actor }}
+          REPO: ${{ github.repository }}
+          SERVER_URL: ${{ github.server_url }}
+          RUN_ID: ${{ github.run_id }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_URL: ${{ github.event.issue.html_url }}
+          COMMENT_BODY: ${{ github.event.comment.body }}
+          COMMENT_URL: ${{ github.event.comment.html_url }}
+          PR_TITLE: ${{ github.event.pull_request.title }}
+          PR_URL: ${{ github.event.pull_request.html_url }}
+          HEAD_MESSAGE: ${{ github.event.head_commit.message }}
+          HEAD_URL: ${{ github.event.head_commit.url }}
+        run: |
+          python3 - <<'PY'
+          import json, os, sys, urllib.request
+          e = os.environ
+          token, chat = e.get('TELEGRAM_BOT_TOKEN'), e.get('TELEGRAM_CHAT_ID')
+          if not token or not chat:
+              if e.get('EVENT_NAME') in ('pull_request', 'pull_request_review', 'pull_request_review_comment') and e.get('PR_FROM_FORK') == 'true':
+                  print('Fork PR: secrets unavailable; notification skipped.')
+                  sys.exit(0)
+              sys.exit('Telegram secrets are not configured.')
+          title = (e.get('PR_TITLE') or e.get('ISSUE_TITLE') or e.get('HEAD_MESSAGE') or 'Workflow dispatch').splitlines()[0][:300]
+          link = e.get('COMMENT_URL') or e.get('PR_URL') or e.get('ISSUE_URL') or e.get('HEAD_URL') or (e['SERVER_URL']+'/'+e['REPO']+'/actions/runs/'+e['RUN_ID'])
+          msg = '\n'.join(['Sự kiện: '+e['EVENT_NAME']+' '+e.get('EVENT_ACTION',''), 'Repo: '+e['REPO'], 'Người thực hiện: '+e['ACTOR'], 'Tiêu đề: '+title, 'Link: '+link])
+          comment = ' '.join(e.get('COMMENT_BODY', '').split())[:500]
+          if comment:
+              msg += '\nBình luận: ' + comment
+          data = json.dumps({'chat_id':chat,'text':msg}).encode()
+          req = urllib.request.Request('https://api.telegram.org/bot'+token+'/sendMessage', data=data, headers={'Content-Type':'application/json'})
+          try:
+              with urllib.request.urlopen(req, timeout=20) as response:
+                  if not json.load(response).get('ok'): sys.exit('Telegram API reported failure.')
+          except Exception:
+              sys.exit('Telegram delivery failed; check secret configuration and bot permissions.')
+          PY
